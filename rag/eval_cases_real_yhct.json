@@ -1,0 +1,89 @@
+[
+  {
+    "id": "EVAL-001",
+    "query": "Triệu chứng của cảm mạo phong hàn là gì?",
+    "expected_document_ids": [
+      "SRC-06"
+    ],
+    "expected_page": "trang 265",
+    "expected_terms": [
+      "nói khàn",
+      "mũi ngạt",
+      "hắt hơi",
+      "sợ lạnh"
+    ]
+  },
+  {
+    "id": "EVAL-002",
+    "query": "Thuốc điều trị cảm mạo phong hàn là gì?",
+    "expected_document_ids": [
+      "SRC-06"
+    ],
+    "expected_page": "trang 267",
+    "expected_terms": [
+      "kinh giới",
+      "sinh khương",
+      "trần bì",
+      "quế chi",
+      "tía tô",
+      "bạch chỉ",
+      "bạc hà"
+    ]
+  },
+  {
+    "id": "EVAL-003",
+    "query": "Ho nguyên nhân do đâu?",
+    "expected_document_ids": [
+      "SRC-05"
+    ],
+    "expected_page": "trang 442",
+    "expected_terms": [
+      "ngoại cảm",
+      "nội thương",
+      "phong hàn",
+      "phong nhiệt",
+      "phế âm hư",
+      "tỳ dương"
+    ]
+  },
+  {
+    "id": "EVAL-004",
+    "query": "Để phòng bệnh ho thì cần làm gì?",
+    "expected_document_ids": [
+      "SRC-05"
+    ],
+    "expected_page": "trang 443",
+    "expected_terms": [
+      "phòng rét",
+      "giữ ấm",
+      "lao phổi"
+    ]
+  },
+  {
+    "id": "EVAL-005",
+    "query": "Ỉa chảy cấp tính có mấy loại?",
+    "expected_document_ids": [
+      "SRC-05"
+    ],
+    "expected_page": "trang 453",
+    "expected_terms": [
+      "hàn thấp",
+      "2 loại"
+    ]
+  },
+  {
+    "id": "EVAL-006",
+    "query": "Triệu chứng của đau lưng do hàn thấp?",
+    "expected_document_ids": [
+      "SRC-05"
+    ],
+    "expected_page": "trang 458",
+    "expected_terms": [
+      "vùng eo",
+      "nặng",
+      "lạnh",
+      "quay trở khó khăn",
+      "rêu lưỡi trắng mỏng"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+name: yhct-airflow
+
+services:
+  airflow-db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow-local
+      POSTGRES_DB: airflow
+    volumes:
+      - airflow_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airflow -d airflow"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  airflow:
+    build: ./airflow
+    image: yhct-airflow-spark:3.1.8
+    command: standalone
+    depends_on:
+      airflow-db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8088:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: "admin:admin"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow-local@airflow-db/airflow
+      AIRFLOW__CORE__PARALLELISM: "2"
+      AWS_ACCESS_KEY_ID: ${MINIO_ACCESS_KEY:-${MINIO_ROOT_USER:?Set MinIO user}}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_SECRET_KEY:-${MINIO_ROOT_PASSWORD:?Set MinIO password}}
+      PYSPARK_PYTHON: python3
+    volumes:
+      - airflow_home:/opt/airflow
+      - ./airflow/dags:/opt/airflow/dags:ro
+      - ./spark/jobs/etl_silver_gold_spark.py:/opt/spark/jobs/etl_silver_gold_spark.py:ro
+      - ./pipeline/silver/cleaning.py:/opt/spark/project/cleaning.py:ro
+      - ./bronze/_manifest/data_manifest_v1.csv:/opt/spark/source-registry/data_manifest_v1.csv:ro
+      - spark_ivy:/opt/spark-ivy:ro
+    networks:
+      - default
+      - yhct_existing
+
+volumes:
+  airflow_db:
+  airflow_home:
+  spark_ivy:
+    external: true
+    name: yhct-spark_spark_master_ivy
+
+networks:
+  yhct_existing:
+    external: true
+    name: tiulunchuynngnh_default

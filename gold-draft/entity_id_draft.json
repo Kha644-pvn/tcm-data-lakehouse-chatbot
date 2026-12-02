@@ -1,0 +1,897 @@
+{
+  "metadata": {
+    "stage": "entity_id_draft",
+    "source_normalization_file": "entity_normalization_draft.json",
+    "source_disease_metadata_file": "disease_metadata_review.json",
+    "relations_resolved": false,
+    "ready_for_postgresql": false
+  },
+  "diseases": [
+    {
+      "disease_id": "DIS-0001",
+      "name_vi": "Can thận âm hư",
+      "category": "Nội thương",
+      "description": null,
+      "disease_prevention_methods": null,
+      "normalized_key": "can thận âm hư",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "name_vi": "Phong đàm",
+      "category": "Nội thương",
+      "description": null,
+      "disease_prevention_methods": null,
+      "normalized_key": "phong đàm",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "symptom_id": "SYM-0001",
+      "name": "Bán thân bất toại",
+      "description": null,
+      "normalized_key": "bán thân bất toại",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0002",
+      "name": "Chân tay cứng đờ",
+      "description": null,
+      "normalized_key": "chân tay cứng đờ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0003",
+      "name": "Nói ngọng",
+      "description": null,
+      "normalized_key": "nói ngọng",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0004",
+      "name": "miệng méo",
+      "description": null,
+      "normalized_key": "miệng méo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0005",
+      "name": "Đau đầu",
+      "description": null,
+      "normalized_key": "đau đầu",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0006",
+      "name": "hoa mắt",
+      "description": null,
+      "normalized_key": "hoa mắt",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0007",
+      "name": "chóng mặt",
+      "description": null,
+      "normalized_key": "chóng mặt",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0008",
+      "name": "ù tai",
+      "description": null,
+      "normalized_key": "ù tai",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0009",
+      "name": "Chân tay tê dại",
+      "description": null,
+      "normalized_key": "chân tay tê dại",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0010",
+      "name": "Chân tay nặng nề",
+      "description": null,
+      "normalized_key": "chân tay nặng nề",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0011",
+      "name": "khó cử động",
+      "description": null,
+      "normalized_key": "khó cử động",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0012",
+      "name": "Nặng đầu",
+      "description": null,
+      "normalized_key": "nặng đầu",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0013",
+      "name": "Mạch huyền hoạt hoặc phù hoạt",
+      "description": null,
+      "normalized_key": "mạch huyền hoạt hoặc phù hoạt",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "formula_id": "FORM-0001",
+      "name_vi": "Lục vị địa hoàng hoàn",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "lục vị địa hoàng hoàn",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "name_vi": "Đại định phong châu",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "đại định phong châu",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "name_vi": "Đạo đàm thang",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "đạo đàm thang",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "name_vi": "Bán hạ bạch truật thiên ma thang",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "bán hạ bạch truật thiên ma thang",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "herbs": [
+    {
+      "herb_id": "HERB-0001",
+      "name_vi": "Thục địa",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "thục địa",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0002",
+      "name_vi": "Hoài sơn",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "hoài sơn",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0003",
+      "name_vi": "Sơn thù",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sơn thù",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0004",
+      "name_vi": "Đan bì",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đan bì",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0005",
+      "name_vi": "Trạch tả",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "trạch tả",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0006",
+      "name_vi": "Phục linh",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "phục linh",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0007",
+      "name_vi": "Mẫu lệ",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "mẫu lệ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0008",
+      "name_vi": "Miết giáp",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "miết giáp",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0009",
+      "name_vi": "Mạch môn",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "mạch môn",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0010",
+      "name_vi": "A giao",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "a giao",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0011",
+      "name_vi": "Sinh mẫu lệ",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh mẫu lệ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0012",
+      "name_vi": "Sinh quy bản",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh quy bản",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0013",
+      "name_vi": "Kê tử hoàng",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "kê tử hoàng",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0014",
+      "name_vi": "Bạch thược",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bạch thược",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0015",
+      "name_vi": "Ngũ vị tử",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "ngũ vị tử",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0016",
+      "name_vi": "Sinh miết giáp",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh miết giáp",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0017",
+      "name_vi": "Can địa hoàng",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "can địa hoàng",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0018",
+      "name_vi": "Chích cam thảo",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "chích cam thảo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0019",
+      "name_vi": "Đại táo",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đại táo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0020",
+      "name_vi": "Bán hạ chế",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bán hạ chế",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0021",
+      "name_vi": "Sinh khương",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh khương",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0022",
+      "name_vi": "Trần bì",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "trần bì",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0023",
+      "name_vi": "Cam thảo",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "cam thảo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0024",
+      "name_vi": "Đởm nam tinh",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đởm nam tinh",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0025",
+      "name_vi": "Đảng sâm",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đảng sâm",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0026",
+      "name_vi": "Trúc nhự",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "trúc nhự",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0027",
+      "name_vi": "Xương bồ",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "xương bồ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0028",
+      "name_vi": "Thiên ma",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "thiên ma",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0029",
+      "name_vi": "Bạch truật",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bạch truật",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0030",
+      "name_vi": "Bạch linh",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bạch linh",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "contraindications": [],
+  "id_maps": {
+    "disease": {
+      "can thận âm hư": "DIS-0001",
+      "phong đàm": "DIS-0002"
+    },
+    "symptom": {
+      "bán thân bất toại": "SYM-0001",
+      "chân tay cứng đờ": "SYM-0002",
+      "nói ngọng": "SYM-0003",
+      "miệng méo": "SYM-0004",
+      "đau đầu": "SYM-0005",
+      "hoa mắt": "SYM-0006",
+      "chóng mặt": "SYM-0007",
+      "ù tai": "SYM-0008",
+      "chân tay tê dại": "SYM-0009",
+      "chân tay nặng nề": "SYM-0010",
+      "khó cử động": "SYM-0011",
+      "nặng đầu": "SYM-0012",
+      "mạch huyền hoạt hoặc phù hoạt": "SYM-0013"
+    },
+    "formula": {
+      "lục vị địa hoàng hoàn": "FORM-0001",
+      "đại định phong châu": "FORM-0002",
+      "đạo đàm thang": "FORM-0003",
+      "bán hạ bạch truật thiên ma thang": "FORM-0004"
+    },
+    "herb": {
+      "thục địa": "HERB-0001",
+      "hoài sơn": "HERB-0002",
+      "sơn thù": "HERB-0003",
+      "đan bì": "HERB-0004",
+      "trạch tả": "HERB-0005",
+      "phục linh": "HERB-0006",
+      "mẫu lệ": "HERB-0007",
+      "miết giáp": "HERB-0008",
+      "mạch môn": "HERB-0009",
+      "a giao": "HERB-0010",
+      "sinh mẫu lệ": "HERB-0011",
+      "sinh quy bản": "HERB-0012",
+      "kê tử hoàng": "HERB-0013",
+      "bạch thược": "HERB-0014",
+      "ngũ vị tử": "HERB-0015",
+      "sinh miết giáp": "HERB-0016",
+      "can địa hoàng": "HERB-0017",
+      "chích cam thảo": "HERB-0018",
+      "đại táo": "HERB-0019",
+      "bán hạ chế": "HERB-0020",
+      "sinh khương": "HERB-0021",
+      "trần bì": "HERB-0022",
+      "cam thảo": "HERB-0023",
+      "đởm nam tinh": "HERB-0024",
+      "đảng sâm": "HERB-0025",
+      "trúc nhự": "HERB-0026",
+      "xương bồ": "HERB-0027",
+      "thiên ma": "HERB-0028",
+      "bạch truật": "HERB-0029",
+      "bạch linh": "HERB-0030"
+    },
+    "contraindication": {}
+  }
+}

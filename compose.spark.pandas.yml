@@ -1,0 +1,12 @@
+# Optional override. Use only when the base Spark image lacks pandas.
+services:
+  spark-master:
+    build:
+      context: .
+      dockerfile: spark/Dockerfile.etl
+    image: yhct-spark-etl:3.5.7
+  spark-worker:
+    build:
+      context: .
+      dockerfile: spark/Dockerfile.etl
+    image: yhct-spark-etl:3.5.7

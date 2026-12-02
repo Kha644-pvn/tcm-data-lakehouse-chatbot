@@ -1,0 +1,54 @@
+name: yhct-spark
+
+# Isolated Spark development stack. It JOINS the existing YHCT Docker network;
+# it does not alter MinIO, PostgreSQL, Qdrant or existing Delta tables.
+services:
+  spark-master:
+    image: apache/spark:3.5.7-scala2.12-java17-python3-ubuntu
+    container_name: yhct-spark-master
+    user: "0:0"  # DEV: allows spark-submit Ivy dependencies to cache under /root
+    hostname: spark-master
+    entrypoint: ["/bin/bash", "-lc"]
+    command:
+      - "exec /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master --host spark-master --port 7077 --webui-port 8080"
+    ports:
+      - "127.0.0.1:8085:8080"
+    environment:
+      AWS_ACCESS_KEY_ID: ${MINIO_ACCESS_KEY:-${MINIO_ROOT_USER:?Set MinIO user}}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_SECRET_KEY:-${MINIO_ROOT_PASSWORD:?Set MinIO password}}
+      SPARK_LOCAL_DIRS: /tmp/spark
+    volumes:
+      - ./spark/jobs:/opt/spark/jobs:ro
+      - ./bronze/_manifest/data_manifest_v1.csv:/opt/spark/source-registry/data_manifest_v1.csv:ro
+      - spark_master_ivy:/root/.ivy2
+    networks:
+      - yhct_existing
+    restart: unless-stopped
+
+  spark-worker:
+    image: apache/spark:3.5.7-scala2.12-java17-python3-ubuntu
+    container_name: yhct-spark-worker
+    user: "0:0"
+    hostname: spark-worker
+    entrypoint: ["/bin/bash", "-lc"]
+    command:
+      - "exec /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker --host spark-worker --port 7078 --webui-port 8081 --cores 2 --memory 2g spark://spark-master:7077"
+    ports:
+      - "127.0.0.1:8086:8081"
+    environment:
+      AWS_ACCESS_KEY_ID: ${MINIO_ACCESS_KEY:-${MINIO_ROOT_USER:?Set MinIO user}}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_SECRET_KEY:-${MINIO_ROOT_PASSWORD:?Set MinIO password}}
+      SPARK_LOCAL_DIRS: /tmp/spark
+    depends_on:
+      - spark-master
+    networks:
+      - yhct_existing
+    restart: unless-stopped
+
+volumes:
+  spark_master_ivy:
+
+networks:
+  yhct_existing:
+    external: true
+    name: tiulunchuynngnh_default

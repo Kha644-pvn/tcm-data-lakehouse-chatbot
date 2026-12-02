@@ -1,0 +1,20 @@
+[
+  {
+    "normalized_key": "can thận âm hư",
+    "name_vi": "Can thận âm hư",
+    "category": "Nội thương",
+    "description": null,
+    "disease_prevention_methods": null,
+    "reviewed": true,
+    "review_note": "Phân loại theo nguyên nhân YHCT trong nguồn."
+  },
+  {
+    "normalized_key": "phong đàm",
+    "name_vi": "Phong đàm",
+    "category": "Nội thương",
+    "description": null,
+    "disease_prevention_methods": null,
+    "reviewed": true,
+    "review_note": "Phân loại theo nguyên nhân YHCT trong nguồn."
+  }
+]

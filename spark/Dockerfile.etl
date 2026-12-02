@@ -1,0 +1,6 @@
+# OPTIONAL: only for cleaning.py that imports pandas in Spark Python workers.
+# Use the Ubuntu distribution package to avoid system pip/PEP 668 conflicts.
+FROM apache/spark:3.5.7-scala2.12-java17-python3-ubuntu
+USER root
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends python3-pandas \
+    && rm -rf /var/lib/apt/lists/*

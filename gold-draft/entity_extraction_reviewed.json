@@ -1,0 +1,1941 @@
+{
+  "metadata": {
+    "version": "v1.0",
+    "review_status": "in_progress",
+    "review_method": "human_review",
+    "source_layer": "silver_cleaned",
+    "notes": "Chỉ dữ liệu đã kiểm duyệt thủ công mới được phép load vào PostgreSQL Gold.",
+    "last_merged_batch": "batch_01",
+    "last_merged_at": "2026-10-16T12:55:51",
+    "merged_batches": [
+      "batch_01"
+    ]
+  },
+  "documents": [
+    {
+      "document_id": "SRC-01",
+      "title": "Y lý y học cổ truyền",
+      "source_id": "SRC-01",
+      "author_org": "Bộ Y tế",
+      "publish_year": 2008,
+      "doc_type": "giáo trình",
+      "license": "Bản quyền thuộc Bộ Y tế (Vụ Khoa học và Đào tạo)",
+      "version": "v1.0",
+      "file_name": "SRC-01_YLyYHCT_2008.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-01_YLyYHCT_2008.pdf",
+      "source_url": "https://yhoccotruyenqd.vn/download/Y-hoc-co-truyen/Y-ly-Y-hoc-co-truyen.html",
+      "reviewed": true,
+      "review_note": "Sách đào tạo Bác sĩ Y học cổ truyền; chủ biên ThS. Ngô Anh Dũng; đã đối chiếu trang 1-3."
+    },
+    {
+      "document_id": "SRC-02",
+      "title": "Sổ tay thuốc Nam chữa bệnh tuyến cơ sở",
+      "source_id": "SRC-02",
+      "author_org": "Tổng cục Hậu cần - Cục Quân y",
+      "publish_year": 2005,
+      "doc_type": "sổ tay",
+      "license": "chưa xác minh",
+      "version": "v1.0",
+      "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-02_SoTayThuocNam_2005.pdf",
+      "source_url": "https://yhoccotruyenqd.vn/download/Y-hoc-co-truyen/So-tay-thuoc-nam-chua-benh-tuyen-co-so.html",
+      "reviewed": true,
+      "review_note": "Tái bản lần thứ nhất có chỉnh lý và bổ sung; Nhà xuất bản Quân đội Nhân dân."
+    },
+    {
+      "document_id": "SRC-03",
+      "title": "Phòng & chữa bệnh bằng cây thuốc Nam",
+      "source_id": "SRC-03",
+      "author_org": "GS. Trần Thúy - Viện Nghiên cứu & Phổ biến Kiến thức Bách khoa",
+      "publish_year": 2003,
+      "doc_type": "sách chuyên khảo",
+      "license": "chưa xác minh",
+      "version": "v1.0",
+      "file_name": "SRC-03_CayThuocNam_2003.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-03_CayThuocNam_2003.pdf",
+      "source_url": "https://yhoccotruyenqd.vn/download/Y-hoc-co-truyen/Phong-va-chua-benh-bang-cay-thuoc-nam.html",
+      "reviewed": true,
+      "review_note": "Nhà xuất bản Y học; đã đối chiếu trang 1-3."
+    },
+    {
+      "document_id": "SRC-04",
+      "title": "Bệnh học và điều trị đông y",
+      "source_id": "SRC-04",
+      "author_org": "Bộ Y tế",
+      "publish_year": 2007,
+      "doc_type": "giáo trình",
+      "license": "Bản quyền thuộc Bộ Y tế (Vụ Khoa học và Đào tạo)",
+      "version": "v1.0",
+      "file_name": "SRC-04_BenhhocDTDY_2007.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-04_BenhhocDTDY_2007.pdf",
+      "source_url": "https://yhoccotruyenqd.vn/download/Y-hoc-co-truyen/Benh-hoc-va-dieu-tri-dong-y.html",
+      "reviewed": true,
+      "review_note": "Sách đào tạo Bác sĩ Y học cổ truyền; chủ biên PGS.TS. Phan Quan Chí Hiếu."
+    },
+    {
+      "document_id": "SRC-05",
+      "title": "Bài giảng Y học cổ truyền - Tập I",
+      "source_id": "SRC-05",
+      "author_org": "Trường Đại học Y Hà Nội - Khoa Y học cổ truyền",
+      "publish_year": 2005,
+      "doc_type": "giáo trình",
+      "license": "chưa xác minh",
+      "version": "v1.0",
+      "file_name": "SRC-05_BG-YHCT-Tap1_2005.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-05_BG-YHCT-Tap1_2005.pdf",
+      "source_url": "https://yhoccotruyenqd.vn/download/Y-hoc-co-truyen/Bai-giang-Y-hoc-co-truyen-tap-1.html",
+      "reviewed": true,
+      "review_note": "Tái bản lần thứ 4 có sửa chữa và bổ sung; Nhà xuất bản Y học."
+    },
+    {
+      "document_id": "SRC-06",
+      "title": "Giáo trình Y học cổ truyền",
+      "source_id": "SRC-06",
+      "author_org": "PGS.TS. Vũ Nam và cộng sự",
+      "publish_year": 2023,
+      "doc_type": "giáo trình",
+      "license": "chưa xác minh",
+      "version": "v1.0",
+      "file_name": "SRC-06_GT-YHCT_2023.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-06_GT-YHCT_2023.pdf",
+      "source_url": "https://vietbooks.info/threads/giao-trinh-y-hoc-co-truyen-nxb-dai-hoc-quoc-gia-2023-vu-nam-347-trang.104359/",
+      "reviewed": true,
+      "review_note": "Dùng cho đào tạo đại học; chủ biên PGS.TS. Vũ Nam; Nhà xuất bản Đại học Quốc gia Hà Nội."
+    },
+    {
+      "document_id": "SRC-07",
+      "title": "Giáo trình Y học cổ truyền",
+      "source_id": "SRC-07",
+      "author_org": "Trường Trung cấp Quốc tế Mekong",
+      "publish_year": 2021,
+      "doc_type": "giáo trình",
+      "license": "Lưu hành nội bộ",
+      "version": "v1.0",
+      "file_name": "SRC-07_GTYHCT_2021.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_giaotrinh/SRC-07_GTYHCT_2021.pdf",
+      "source_url": "https://ydmekong.edu.vn/public/upload/files/Library/16_GT%20Y%20SY_%20Y%20Hoc%20Co%20Truyen.pdf",
+      "reviewed": true,
+      "review_note": "Giáo trình trình độ Trung cấp Y sĩ; TM. nhóm biên soạn: BSCKI. Nguyễn Trí."
+    },
+    {
+      "document_id": "SRC-08",
+      "title": "Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại - Tập II",
+      "source_id": "SRC-08",
+      "author_org": "Bộ Y tế",
+      "publish_year": 2025,
+      "doc_type": "hướng dẫn điều trị",
+      "license": "chưa xác minh",
+      "version": "v1.0",
+      "file_name": "SRC-08_QD3991_2025.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_nhanuoc/SRC-08_QD3991_2025.pdf",
+      "source_url": "https://khoaduoc.pnt.edu.vn/vi/van-ban-phap-quy/quyet-dinh-so-3991-qd-byt-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-theo-y-hoc-co-truyen-ket-hop-y-hoc-co-truyen-voi-y-hoc-hien-dai-tap-ii",
+      "reviewed": true,
+      "review_note": "Tài liệu chuyên môn ban hành kèm Quyết định số 3991/QĐ-BYT năm 2025."
+    },
+    {
+      "document_id": "SRC-09",
+      "title": "Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại - Tập I",
+      "source_id": "SRC-09",
+      "author_org": "Bộ Y tế",
+      "publish_year": 2020,
+      "doc_type": "hướng dẫn điều trị",
+      "license": "chưa xác minh",
+      "version": "v1.0",
+      "file_name": "SRC-09_QD5013_2020.pdf",
+      "storage_path": "bronze/yhct-corpus/SRC_nhanuoc/SRC-09_QD5013_2020.pdf",
+      "source_url": "http://benhvienyhctlaocai.gov.vn/upload/21262/20220427/QD_5013_01_12_2020_Huong_dan_chan_doan_va_dieu_tri_yhct__yhct_ket_hop_yhhd_514b49e7dd.pdf",
+      "reviewed": true,
+      "review_note": "Tài liệu chuyên môn ban hành kèm Quyết định số 5013/QĐ-BYT ngày 01/12/2020."
+    }
+  ],
+  "diseases": [
+    {
+      "disease_id": "DIS-0001",
+      "name_vi": "Can thận âm hư",
+      "category": "Nội thương",
+      "description": null,
+      "disease_prevention_methods": null,
+      "normalized_key": "can thận âm hư",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "name_vi": "Phong đàm",
+      "category": "Nội thương",
+      "description": null,
+      "disease_prevention_methods": null,
+      "normalized_key": "phong đàm",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "symptom_id": "SYM-0001",
+      "name": "Bán thân bất toại",
+      "description": null,
+      "normalized_key": "bán thân bất toại",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0002",
+      "name": "Chân tay cứng đờ",
+      "description": null,
+      "normalized_key": "chân tay cứng đờ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0003",
+      "name": "Nói ngọng",
+      "description": null,
+      "normalized_key": "nói ngọng",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0004",
+      "name": "miệng méo",
+      "description": null,
+      "normalized_key": "miệng méo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0005",
+      "name": "Đau đầu",
+      "description": null,
+      "normalized_key": "đau đầu",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0006",
+      "name": "hoa mắt",
+      "description": null,
+      "normalized_key": "hoa mắt",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0007",
+      "name": "chóng mặt",
+      "description": null,
+      "normalized_key": "chóng mặt",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0008",
+      "name": "ù tai",
+      "description": null,
+      "normalized_key": "ù tai",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0009",
+      "name": "Chân tay tê dại",
+      "description": null,
+      "normalized_key": "chân tay tê dại",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0010",
+      "name": "Chân tay nặng nề",
+      "description": null,
+      "normalized_key": "chân tay nặng nề",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0011",
+      "name": "khó cử động",
+      "description": null,
+      "normalized_key": "khó cử động",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0012",
+      "name": "Nặng đầu",
+      "description": null,
+      "normalized_key": "nặng đầu",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "symptom_id": "SYM-0013",
+      "name": "Mạch huyền hoạt hoặc phù hoạt",
+      "description": null,
+      "normalized_key": "mạch huyền hoạt hoặc phù hoạt",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "formula_id": "FORM-0001",
+      "name_vi": "Lục vị địa hoàng hoàn",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "lục vị địa hoàng hoàn",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "name_vi": "Đại định phong châu",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "đại định phong châu",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "name_vi": "Đạo đàm thang",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "đạo đàm thang",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "name_vi": "Bán hạ bạch truật thiên ma thang",
+      "origin_document_id": "SRC-09",
+      "preparation_method": null,
+      "usage_note": null,
+      "normalized_key": "bán hạ bạch truật thiên ma thang",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "herbs": [
+    {
+      "herb_id": "HERB-0001",
+      "name_vi": "Thục địa",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "thục địa",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0002",
+      "name_vi": "Hoài sơn",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "hoài sơn",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0003",
+      "name_vi": "Sơn thù",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sơn thù",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0004",
+      "name_vi": "Đan bì",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đan bì",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0005",
+      "name_vi": "Trạch tả",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "trạch tả",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0006",
+      "name_vi": "Phục linh",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "phục linh",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        },
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0007",
+      "name_vi": "Mẫu lệ",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "mẫu lệ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0008",
+      "name_vi": "Miết giáp",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "miết giáp",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0009",
+      "name_vi": "Mạch môn",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "mạch môn",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0010",
+      "name_vi": "A giao",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "a giao",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0011",
+      "name_vi": "Sinh mẫu lệ",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh mẫu lệ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0012",
+      "name_vi": "Sinh quy bản",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh quy bản",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0013",
+      "name_vi": "Kê tử hoàng",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "kê tử hoàng",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0014",
+      "name_vi": "Bạch thược",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bạch thược",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0015",
+      "name_vi": "Ngũ vị tử",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "ngũ vị tử",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0016",
+      "name_vi": "Sinh miết giáp",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh miết giáp",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0017",
+      "name_vi": "Can địa hoàng",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "can địa hoàng",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0018",
+      "name_vi": "Chích cam thảo",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "chích cam thảo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0019",
+      "name_vi": "Đại táo",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đại táo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0020",
+      "name_vi": "Bán hạ chế",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bán hạ chế",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0021",
+      "name_vi": "Sinh khương",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "sinh khương",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0022",
+      "name_vi": "Trần bì",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "trần bì",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0023",
+      "name_vi": "Cam thảo",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "cam thảo",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0024",
+      "name_vi": "Đởm nam tinh",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đởm nam tinh",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0025",
+      "name_vi": "Đảng sâm",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "đảng sâm",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0026",
+      "name_vi": "Trúc nhự",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "trúc nhự",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0027",
+      "name_vi": "Xương bồ",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "xương bồ",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0028",
+      "name_vi": "Thiên ma",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "thiên ma",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0029",
+      "name_vi": "Bạch truật",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bạch truật",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "herb_id": "HERB-0030",
+      "name_vi": "Bạch linh",
+      "origin": null,
+      "properties": null,
+      "normalized_key": "bạch linh",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "contraindications": [],
+  "formula_herb": [
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0001",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0002",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0008",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0003",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0004",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0005",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0006",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0007",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0009",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0010",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0011",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0012",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0013",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 2,
+      "dosage_unit": "quả",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0014",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0015",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0016",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0017",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0018",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0020",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0022",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0006",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0023",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0025",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0024",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0026",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 4,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0027",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0019",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0021",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 3,
+      "dosage_unit": "lát",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0020",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0028",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0029",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0030",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0022",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0023",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "formula_disease": [
+    {
+      "formula_id": "FORM-0001",
+      "disease_id": "DIS-0001",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "disease_id": "DIS-0001",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "disease_id": "DIS-0002",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "disease_id": "DIS-0002",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "disease_symptom": [
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0001",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0002",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0003",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0004",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0005",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0006",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0007",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0008",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0001",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0003",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0004",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0009",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0010",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0011",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0012",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0006",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0007",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0013",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ]
+}

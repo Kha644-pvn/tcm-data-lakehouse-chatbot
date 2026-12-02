@@ -1,0 +1,934 @@
+{
+  "metadata": {
+    "stage": "relation_id_draft",
+    "source_review_file": "entity_review_batch_01_reviewed.json",
+    "source_entity_file": "entity_id_draft.json",
+    "ready_for_postgresql": false
+  },
+  "formula_herb": [
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0001",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0002",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0008",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0003",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0004",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0005",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0006",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0007",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0009",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0010",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0011",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0012",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0013",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 2,
+      "dosage_unit": "quả",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0014",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0015",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0016",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0017",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0018",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0020",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0022",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0006",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0023",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0025",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0024",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0026",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 4,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0027",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0019",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0021",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 3,
+      "dosage_unit": "lát",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0020",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0028",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0029",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0030",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0022",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0023",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "formula_disease": [
+    {
+      "formula_id": "FORM-0001",
+      "disease_id": "DIS-0001",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0002",
+      "disease_id": "DIS-0001",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0003",
+      "disease_id": "DIS-0002",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "formula_id": "FORM-0004",
+      "disease_id": "DIS-0002",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ],
+  "disease_symptom": [
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0001",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0002",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0003",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0004",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0005",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0006",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0007",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "symptom_id": "SYM-0008",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0001",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0003",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0004",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0009",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0010",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0011",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0012",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0006",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0007",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "symptom_id": "SYM-0013",
+      "is_primary": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ]
+}

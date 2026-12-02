@@ -1,0 +1,622 @@
+[
+  {
+    "review_id": "REV-0001",
+    "review_focus_type": "disease",
+    "source_ref": "04c68e58e72393f1",
+    "document_id": "SRC-06",
+    "file_name": "SRC-06_GT-YHCT_2023.pdf",
+    "page_or_section": "trang 300",
+    "text_snippet": "BÀI 4. DAU VUNG THAT LUNG\n\nMuc tiéu:\n: - Trình bày được bệnh danh, nguyên nhân đau vùng that lưng theo Y hoc\n: cổ truyền.\n\n- Chẩn đoán được các thể lâm sàng, phương pháp điều trị và phòng bệnh\n\n¡ theo Y học cổ truyền.\nEt\n\n1. ĐẠI CƯƠNG\n1.1. Quan điểm của Y hoc hiện đại\n\nĐau vùng thắt lưng là thuật ngữ được sử dụng dé chỉ các triệu\nchứng đau khu trú tại vùng giữa khoang xương sườn l2 và nếp lăn liên\nmông ở một bên hoặc ca hai bền. Dau vùng that lưng là một bệnh lý\nthường gặp trên lâm sàng. Có đến 70 - 85% dan số bị đau vùng that lưng\nít nhất một lần trong đời và khoảng 10% số này bị chuyên thành đau cột\nsông thắt lưng mạn tính. Bệnh gặp ở cả nam và nữ, mọi lứa tuôi, mọi\nngành nghề nhưng đang có xu hướng trẻ hóa do lối sống tĩnh tại, thiếu\nvận động.\n1.2. Quan điểm của Y học cổ truyền\n\nĐau thắt lưng một bên hay hai bên cột sông là một chứng bệnh do\nnhiều nguyên nhân gây ra. Có thê chia làm 2 loại: đau lưng cấp và đau\nlưng mạn.\n\nBệnh danh: Y học cỗ truyền gọi chứng đau lưng là: Yêu thông.\n\nPhân loại và nguyên nhân gây bệnh:\n\n- Đau lưng cấp:\n\n+ Đau lưng cấp do hàn thấp: xảy ra đột ngột do bị lạnh, mưa, âm\nthấp gây co cứng cơ ở sống lưng một bên hoặc cả hai bên.",
+    "candidate_types": [
+      "disease"
+    ],
+    "matched_rules": {
+      "disease": [
+        "(?m)^\\s*bệnh danh\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0002",
+    "review_focus_type": "disease",
+    "source_ref": "539f903754b967ae",
+    "document_id": "SRC-09",
+    "file_name": "SRC-09_QD5013_2020.pdf",
+    "page_or_section": "trang 22",
+    "text_snippet": "21\n\nGOUT\n\n(THỐNG PHONG)\n\nI. ĐẠI CƯƠNG\n\nBệnh gout thường gặp ở nam giới tuổi trung niên 30 - 50 tuổi, tuy nhiên có thể gặp\nở người trẻ tuổi hoặc nữ giới. Bệnh gây ra do rối loạn chuyển hóa nhân purin, với các\nđợt viêm khớp cấp tính.\n\nChẩn đoán: Có thể áp dụng một trong các tiêu chuẩn sau:\n- Tiêu chuẩn Bennet và Wood năm 1968 được áp dụng rộng rãi nhất ở Việt Nam do dễ\nnhớ và phù hợp với điều kiện thiếu xét nghiệm:\na. Hoặc tìm thấy tinh thể natri urat trong dịch khớp hay trong các hạt tophi.\nb. Hoặc tối thiểu có hai trong các yếu tố sau đây:\n+ Tiền sử hoặc hiện tại có tối thiểu 2 đợt sưng đau của một khớp với tính khởi phát đột\nngột, đau dữ dội và khỏi hoàn toàn trong vòng 2 tuần.\n+ Tiền sử hoặc hiện tại có sưng đau khớp bàn ngón chân cái với các tính chất như trên.\n+ Có hạt tophi.\n+ Đáp ứng tốt với colchicin (giảm viêm, giảm đau trong 48 giờ) trong tiền sử hoặc hiện\ntại.\n\nChẩn đoán xác định khi có tiêu chuẩn a hoặc 2 yếu tố của tiêu chuẩn b.\n- Tiêu chuẩn ILAR và Omeract năm 2000: Độ nhạy 70%, đặc hiệu 78,8%.\n+ Có tinh thể urat đặc trưng trong dịch khớp, và/hoặc:\n+ Hạt tophi được chứng minh có chứa tinh thể urat bằng phương pháp hóa học hoặc\nkính hiển vi phân cực, và/hoặc:\n+ Có 6 trong số 12 biểu hiện lâm sàng, xét nghiệm và X quang sau:\n\nViêm tiến triển tối đa trong vòng một ngày.\nCó hơn một đợt viêm khớp cấp.\nViêm khớp ở một khớp.\nĐỏ vùng khớp.\nSưng, đau khớp bàn ngón chân cái.\nViêm khớp bàn ngón chân cái ở một bên.\nViêm khớp cổ chân một bên.\nHạt Tophi nhìn thấy được.\nTăng acid uric trong máu.\nSưng đau khớp không đối xứng.\nNang dưới vỏ xương, không có hình khuyết xương trên X quang.\nCấy vi khuẩn âm tính.\nBệnh gout được mô tả đầu tiên trong sách “Đan Khê tâm pháp” với tên gọi là\nchứng Thống phong, ngoài ra còn gọi là “Lịch tiết phong”, “Bạch hổ phong”, “Bạch hổ\nlịch tiết”.\nII. NGUYÊN NHÂN VÀ CƠ CHẾ BỆNH SINH THEO Y HỌC CỔ TRUYỀN\n\nThống phong là do phong hàn thấp hoặc phong thấp nhiệt tà thừa lúc chính khí hư\ntổn, vệ ngoại bất cố xâm phạm vào kinh mạch; kèm theo công năng thăng thanh giáng",
+    "candidate_types": [
+      "disease"
+    ],
+    "matched_rules": {
+      "disease": [
+        "(?m)^\\s*chẩn đoán\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0003",
+    "review_focus_type": "disease",
+    "source_ref": "febdf31d53df3782",
+    "document_id": "SRC-09",
+    "file_name": "SRC-09_QD5013_2020.pdf",
+    "page_or_section": "trang 81",
+    "text_snippet": "80\n\ngia giảm thành phần, khối lượng các vị thuốc cổ truyền hoặc kê đơn các thành phẩm\nthuốc cổ truyền, thuốc dược liệu cho phù hợp với chẩn đoán.\n1. Thể can thận âm hư\nThường gặp ở người có thể trạng gầy, người cao tuổi, tăng huyết áp và có xơ vữa mạch.\n1.1.\nTriệu chứng: Bán thân bất toại (yếu, liệt nửa người), chân tay cứng đờ, co quắp,\nnói ngọng, miệng méo, đau đầu, hoa mắt chóng mặt, ù tai, chất lưỡi đỏ, không rêu hoặc\nrêu vàng khô. Mạch huyền sác.\n1.2.\nChẩn đoán\n- Chẩn đoán bát cương: Lý hư nhiệt.\n- Chẩn đoán tạng phủ: Can thận âm hư.\n- Chẩn đoán nguyên nhân: Bất nội ngoại nhân (nội thương).\n1.3.\nPháp điều trị: Tư âm tiềm dương, trấn hỏa tức phong.\n1.4.\nPhương\n1.4.1. Điều trị bằng thuốc\n- Cổ phương: Lục vị địa hoàng hoàn (Tiểu nhi dược chứng trực quyết)\n\nThục địa\n12g\nTrạch tả\n08g\nHoài sơn\n12g\nPhục linh\n08g\nSơn thù\n12g\nMẫu lệ\n10g\nĐan bì\n08g\nMiết giáp\n10g\nSắc uống ngày 1 thang, chia 2 lần.\n+ Hoặc bài: Đại định phong châu (Ôn bệnh điều biện)\n\nMạch môn\n10g\nBạch thược\n10g\nA giao\n08g\nNgũ vị tử\n08g\nSinh mẫu lệ\n10g\nSinh miết giáp\n10g\nSinh quy bản\n10g\nCan địa hoàng\n08g\nKê tử hoàng\n2 quả\nChích cam thảo\n06g\nSắc uống ngày 1 thang, chia 2 lần. Chú ý sau khi sắc xong cho Kê tử hoàng vào\nbát thuốc và uống nóng.\n- Đối pháp lập phương: Lựa chọn các vị thuốc thuộc các nhóm thuốc theo pháp điều trị.\n- Nghiệm phương:\n\nLong cốt\n12g\nMẫu lệ\n12g\nQuy bản\n12g\nMiết giáp\n12g\nBạch thược\n12g\nHuyền sâm\n12g\nThiên môn\n12g\nNgưu tất\n12g\nCâu đằng\n12g\nCam thảo\n06g\nSắc uống ngày 1 thang, chia 2 lần.\n1.4.2. Điều trị không dùng thuốc\n- Châm:\n+ Phác đồ huyệt chung:\nBách hội (GV.20)\nKiên tỉnh (GB.21)\nKiên ngung (LI.15)\nTý nhu (LI.14)\nKhúc trì (LI.11)\nThủ tam lý (LI.10)\nNgoại quan (TE.5)\nDương trì (TE.4)",
+    "candidate_types": [
+      "disease",
+      "symptom",
+      "herb"
+    ],
+    "matched_rules": {
+      "disease": [
+        "(?m)^\\s*chẩn đoán\\s*[:\\-]"
+      ],
+      "symptom": [
+        "\\btriệu chứng\\s*[:\\-]"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0004",
+    "review_focus_type": "disease",
+    "source_ref": "75339fa35b88c1dc",
+    "document_id": "SRC-09",
+    "file_name": "SRC-09_QD5013_2020.pdf",
+    "page_or_section": "trang 83",
+    "text_snippet": "82\n\nĐịa ngũ hội (GB.42)\nChâm bổ các huyệt:\nThận du (BL.23) xuyên Bạch hoàn du (BL.30)\nTam âm giao (SP.6) xuyên Âm cốc (KI.10)\nThái khê (KI.3) xuyên Trúc tân (KI.9)\nHuyết hải (SP.10) xuyên Âm liêm (LB.11)\nLiệu trình: 10 – 15 lần/liệu trình. Thời gian châm 20 – 30 phút/lần.\n- Laser châm: Công thức huyệt như trong công thức huyệt điện châm. Liều điều trị: A\nthị huyệt 1 – 2J/cm2, các huyệt khác 1 – 3J/cm2. Thời gian 15 – 20 phút cho một lần\nlaser châm. Mỗi ngày một lần, một liệu trình từ 10 đến 15 lần.\n- Thủy châm: Sử dụng các thuốc có chỉ định tiêm bắp, tùy từng trường hợp cụ thể người\nthầy thuốc có thể sử dụng thuốc phù hợp với chẩn đoán. Mỗi lần thủy châm 2 – 3 huyệt,\nmỗi huyệt 1 – 2ml, ngày thủy châm 1 lần, từ 10 đến 15 ngày/liệu trình.\n- Xoa bóp bấm huyệt: Thực hiện các động tác xoa bóp bấm huyệt và vận động nửa\nngười bên liệt. Day, ấn, bấm huyệt như trong công thức huyệt điện châm. Liệu trình: từ\n10 đến 15 ngày/liệu trình. Mỗi lần xoa bóp bấm huyệt 30 phút, ngày 1 lần.\nChú ý: Tổng số liệu trình điều trị có thể thay đổi tùy theo tình trạng bệnh lý của mỗi\nngười bệnh.\n2. Thể phong đàm\nThường gặp ở những người tăng huyết áp, béo phì, cholesterol máu cao.\n2.1.\nTriệu chứng: Bán thân bất toại (liệt nửa người), chân tay tê dại, nặng nề, khó cử\nđộng, miệng méo, nói ngọng, nặng đầu, hoa mắt chóng mặt, lưỡi bệu, dính nhớt, rêu\ntrắng dày. Mạch huyền hoạt hoặc phù hoạt.\n2.2.\nChẩn đoán\n- Chẩn đoán bát cương: Lý hư.\n- Chẩn đoán tạng phủ: Tỳ hư.\n- Chẩn đoán nguyên nhân: Bất nội ngoại nhân (nội thương, đàm thấp hoá hoả sinh\nphong).\n2.3.\nPháp điều trị: Kiện tỳ, trừ đàm thông lạc.\n2.4.\nPhương điều trị\n2.4.1. Điều trị bằng thuốc\n- Cổ phương: “Đạo đàm thang” (Tế sinh phương)\n\nBán hạ chế\n12g\nĐảng sâm\n12g\nTrần bì\n08g\nTrúc nhự\n04g\nPhục linh\n12g\nXương bồ\n12g\nCam thảo\n06g\nĐại táo\n12g\nĐởm nam tinh\n12g\nSinh khương\n3 lát\nSắc uống ngày 1 thang chia 2 lần.\n+ Hoặc dùng bài “Bán hạ bạch truật thiên ma thang” (Y học tâm ngộ)\n\nBán hạ chế\n12g\nTrần bì\n06g\nThiên ma\n12g\nCam thảo\n06g\nBạch truật\n12g\nBạch linh\n12g\nSắc uống ngày 1 thang chia 2 lần.",
+    "candidate_types": [
+      "disease",
+      "symptom",
+      "formula",
+      "herb"
+    ],
+    "matched_rules": {
+      "disease": [
+        "(?m)^\\s*chẩn đoán\\s*[:\\-]"
+      ],
+      "symptom": [
+        "\\btriệu chứng\\s*[:\\-]"
+      ],
+      "formula": [
+        "\\bdùng bài\\s+"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0005",
+    "review_focus_type": "disease",
+    "source_ref": "d8d28302ba4819f2",
+    "document_id": "SRC-09",
+    "file_name": "SRC-09_QD5013_2020.pdf",
+    "page_or_section": "trang 134",
+    "text_snippet": "133\n\n+ Mức độ triệu chứng, ảnh hưởng của bệnh (mMRC, CAT).\n+ Nguy cơ đợt cấp (tiền sử đợt cấp/năm, mức độ nặng đợt cấp).\n\nĐánh giá được tổ hợp theo biểu đồ sau:\n\nChẩn đoán: BPTNMT GOLD 1, 2, 3, 4; nhóm A, B, C, D:\n\n+\nBPTNMT nhóm A - Nguy cơ thấp, ít triệu chứng\n+\nBPTNMT nhóm B - Nguy cơ thấp, nhiều triệu chứng\n+\nBPTNMT nhóm C - Nguy cơ cao, ít triệu chứng\n+\nBPTNMT nhóm D - Nguy cơ cao, nhiều triệu chứng\n- Điều trị bằng thuốc YHHĐ:\n\nLựa chọn thuốc YHHĐ theo giai đoạn và mức độ nặng của bệnh phổi tắc nghẽn\nmạn tính GOLD 2018.\n- Điều trị không dùng thuốc: Bên cạnh việc dùng thuốc tất cả các thể lâm sàng YHCT\ncần tuân thủ nguyên tắc:\n\n+ Ngừng tiếp xúc với yếu tố nguy cơ.\n+ Cai nghiện thuốc lá.\n+ Tiêm vacxin phòng nhiễm trùng đường hô hấp.\n+ Vệ sinh mũi họng thường xuyên.\n+ Giữ ấm cổ ngực về mùa lạnh.\n+ Phát hiện sớm và điều trị kịp thời các nhiễm trùng tai mũi họng, răng hàm mặt.\n+ Phát hiện và điều trị các bệnh đồng mắc.\nV. PHÒNG BỆNH\n- Tránh tiếp xúc với các yếu tố nguy cơ: thuốc lá, ô nhiễm không khí…\n\nFEV1 (% dự đoán)\n\nGOLD 1\n≥ 80\n\nGOLD 2 50 – 79\n\nGOLD 3 30 – 49\n\nGOLD 4\n< 30\n\nTiền sử\nđợt cấp\n≥ 2 hoặc ≥ 1\n\nđợt cấp phải\nnhập viện\n0 hoặc 1 (đợt\ncấp không phải\nnhập viện)\n\nC\nD\n\nA\nB\n\nmMRC 0-1\n\nCAT < 10\n\nmMRC ≥ 2\n\nCAT ≥ 10\n\nChẩn đoán\n\ndựa vào đo\n\nCNTK phổi\n\nĐánh giá\n\nmức độ tắc\n\nnghẽn\n\nĐánh giá triệu\n\nchứng/nguy cơ\n\nđợt cấp\n\nFEV1/FVC\n\n<0,7 sau test\n\nhồi phục phế\n\nquản\n\nTriệu chứng",
+    "candidate_types": [
+      "disease",
+      "symptom"
+    ],
+    "matched_rules": {
+      "disease": [
+        "(?m)^\\s*chẩn đoán\\s*[:\\-]"
+      ],
+      "symptom": [
+        "\\btriệu chứng\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0006",
+    "review_focus_type": "symptom",
+    "source_ref": "d75676738635c360",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 30",
+    "text_snippet": "30\n\nTỳ hư với các triệu chứng: Chán ăn, mệt mỏi, tay chân vô lực, tiêu lỏng thì:\n\n− Có thể do Tâm Hoả suy (Hư tà ) còn gọi là Tâm Tỳ Khí Huyết lưỡng hư\n\nkèm thêm các triệu chứng như: Mất ngủ, hay quên, sắc mặt trắng, lưỡi\nnhợt, Tâm quí chính xung, mạch nhược hoặc kết, đại …\n\n− Có thể do Can Mộc vượng (Vi tà ) còn gọi là Can (Tỳ) vị bất hoà kèm thêm\n\ncác triệu chứng như: Ngực sườn, thượng vị đau tức, bụng trướng sôi, tính\ntình gắt gỏng..\n\n− Có thể do Phế Kim suy (Thực tà ) còn gọi là Phế Tỳ Khí hư kèm thêm các\n\ntriệu chứng như: Khó thở, ho nhiều đờm dãi, da lông khô thưa …\n\n− Có thể đưa đến Thận thuỷ vượng (Tặc tà ) còn gọi là Tỳ Thận Dương hư\n\nkèm thêm các triệu chứng như: Tay chân lạnh, sợ lạnh, ngũ canh tả , phù\nthủng hoặc cổ trướng …\n\n− Còn nếu bản thân Tỳ bị bệnh mà không do từ tạng phủ nào gây ra thì gọi\n\nlà Chính tà.\n\n3.3.3. Trong chẩn đoán\n\nSử dụng bốn phương pháp Vọng – Văn – Vấn – Thiết tập trung vào các\nchức năng của tạng phủ và các biểu hiện bên ngoài của chúng như Ngũ quan,\nNgũ thể, Ngũ chí …\n\nVí dụ: Khi tạng Tỳ có bệnh thì:\n\n− Vọng chẩn: Bắp thịt tay chân bệu nhão, môi khô héo không đầy đặn.\n\n− Văn chẩn: Tiếng oẹ, tiếng nôn, tiếng nấc cục, tiếng nói thấp nhỏ, hơi thở\n\nngắn.\n\n− Vấn chẩn: ăn kém, chậm tiêu, bụng trướng hơi hoặc cổ trướng, đại tiện\n\nlỏng, lỵ, rong kinh, sa Tạng Phủ, tính tình hay âu lo.\n\n− Thiết chẩn: - Kinh lạc chẩn: Tìm áp thống điểm của kinh Tỳ.\n\n− Mạch chẩn: Chú ý bộ Quan / tay phải.\n\n3.3.4. Trong điều trị\n\nVận dụng Âm Dương đối lập và Ngũ hành tương sinh: Mẹ thực tả con, con\như bổ mẹ.\n\nVí dụ:\n\n− Chứng đầu choáng mắt hoa do Can Dương thịnh thì phép trị là Tả Tâm\n\nHỏa (mẹ thực tả con).\n\n− Chứng đầu choáng mắt hoa do Can Huyết hư thì phép trị là Bổ Thận Thủy\n\n(con hư bổ mẹ).",
+    "candidate_types": [
+      "symptom"
+    ],
+    "matched_rules": {
+      "symptom": [
+        "\\btriệu chứng\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0007",
+    "review_focus_type": "symptom",
+    "source_ref": "c4c7d022de5d193f",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 82",
+    "text_snippet": "82\n\nDo đó, khi Tông khí kém sẽ có biểu hiện của:\n\n− Mệt mỏi.\n\n− Tiếng nói thấp, nhỏ, hụt hơi.\n\n− Gắng sức thì vã mồ hôi.\n\n− Mặt trắng nhợt.\n\n− Mạch yếu, nhỏ.\n\nb. Dinh khí:\n\nCó nguồn gốc từ thức ăn uống qua khí hóa của Tỳ Vị mà sinh ra, có chức\nnăng dinh dưỡng tòan thân.\n\nDo đó, khi thiếu hụt Dinh khí bệnh nhân thường có trạng thái suy kiệt\n(Cachexia).\n\nc. Vệ khí :\n\nCó nguồn gốc từ thức ăn uống qua khí hóa của Tỳ Vị mà thành nhưng\nđược phân bố bởi Thượng tiêu, nó có chức năng ôn dưỡng Tạng Phủ và bảo vệ bì\nmao tấu lý.\n\nDo đó, khi suy giảm Vệ khí thì cơ thể dễ bị mắc các bệnh thời khí, truyền\nnhiễm.\n\n3. THầN\n\nThần được sinh ra bởi Tinh tiên thiên và nuôi dưỡng bởi Tinh hậu thiên.\nThần là khái niệm chung về hoạt động tinh thần của con người.\n\nDo đó khi Thần bị rối loạn sẽ có biểu hiện:\n\n− Hôn mê.\n\n− Cuồng sảng.\n\n− Trầm uất.\n\n− Mất trí nhớ.\n\n− Rối loạn hành vi, ngôn ngữ.\n\n4. HUYếT\n\nLà chất dịch màu đỏ có nguồn gốc từ đồ ăn thức uống được Tỳ Vị khí hóa\nmà thành. Chúng luân chuyển khắp cơ thể qua các mạch máu để dinh dưỡng\ntoàn thân. Thông thường Huyết được tạo thành từ:\n\n− Thận chủ cốt tủy, tủy hóa sinh thành Huyết.\n\n− Tỳ khí hóa tinh hoa thủy cốc rồi qua tác dụng khí hóa của Tâm Phế mà\n\nthành.",
+    "candidate_types": [
+      "symptom"
+    ],
+    "matched_rules": {
+      "symptom": [
+        "\\bbiểu hiện\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0008",
+    "review_focus_type": "symptom",
+    "source_ref": "31ee0fa07e891270",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 83",
+    "text_snippet": "83\n\nDo đó, khi bị suy kém sẽ có biểu hiện Huyết hư như:\n\n− Người mệt mỏi.\n\n− Sắc mặt, môi, móng nhợt nhạt.\n\n− Da, lông thưa khô.\n\n− Hoa mắt.\n\n− Chóng mặt.\n\nNgược lại, khi Huyết bị ứ trệ không lưu thông được sẽ sinh tím tái toàn\nthân hoặc cục bộ hoặc sưng, nóng đỏ, đau.\n\n5. TâN DịCH\n\nTân là một loại thể dịch của cơ thể sinh ra từ đồ ăn thức uống do Tỳ vận\nhóa thăng phần thanh lên Phế, qua tác dụng tuyên phát của Phế mà phân bổ\nkhắp cơ thể phân bố đến cơ nhục, bì phu để ôn dưỡng cơ nhục và tươi nhuận da\nlông. Sau đó, trở thành trọc theo Tam tiêu (dưới sự túc giáng của Phế) xuống\nBàng quang. ở đây dưới tác dụng của Thận Khí sẽ trở thành 2 phần, phần\nthanh đưa trở lại Phế để phục nguyên thành tân dịch mới, phần trọc thành\nnước tiểu thải ra ngòai theo khí của Tam tiêu. Trong YHCT, Tân bao gồm nước\nbọt, dịch vị, dịch trường, mồ hôi, nước tiểu …\n\nDịch cũng có từ nguồn gốc từ đồ ăn thức uống hóa sinh mà thành. Thường\nxuất hiện trong các lổ tự nhiên (Khiếu), dịch não tủy, khớp có tính chất trơn\nnhớt đậm đặc hơn Tân.\n\nSự thiếu hụt Tân dịch thường đưa tới những triệu chứng:\n\n− Khô khát.\n\n− Ho khan.\n\n− Mất tiếng.\n\n− Tiểu ít.\n\n− Da lông khô thưa.\n\n− Các khớp xương đau nhức, vận động khó khăn.\n\nNgược lại khi Tân dịch bị ứ đọng sẽ có những biểu hiện:\n\n− Đàm ẩm.\n\n− Huyền ẩm.\n\n− Thủy thũng, cổ trướng.",
+    "candidate_types": [
+      "symptom"
+    ],
+    "matched_rules": {
+      "symptom": [
+        "\\btriệu chứng\\s*[:\\-]",
+        "\\bbiểu hiện\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0009",
+    "review_focus_type": "symptom",
+    "source_ref": "932f95ddc8af67f9",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 114",
+    "text_snippet": "114\n\n3.1. Phần hành chính\n\n− Tên, tuổi, giới tính.\n\n− Quê quán (bao gồm những địa phương khác mà người bệnh cư trú lâu\n\nngày). Yếu tố thời tiết, địa lý, phong tục, tập quán khác nhau đều có quan\nhệ mật thiết với tật bệnh.\n\n3.2. Bệnh sử\n\nCần chú ý phần này là phần khai thác về lịch sử bệnh và diễn tiến của\nbệnh, phần này được thực hiện như sau:\n\nTrước tiên là khai thác những dấu chứng cơ năng mà bệnh nhân\nthan phiền (còn gọi là triệu chứng đến khám). Đưa từng dấu chứng ấy vào\nkhai thác những tính chất sau:\n\n− Khởi phát: Khi nào? Yếu tố gây khởi phát? (có hay không? và là yếu tố gì?)\n\n− Vị trí xuất hiện của triệu chứng: Nơi nào trên cơ thể? (càng khu trú, càng\n\ncụ thể càng tốt). Có lan đi đâu không? (mô tả cụ thể vùng lan)\n\n− Tính chất của triệu chứng ấy: Dữ dội? ồn ào? Kín đáo? Nhẹ nhàng? …\n\n− Những yếu tố làm triệu chứng ấy tăng lên hoặc giảm xuống: Yếu tố thời\n\ngian trong ngày? Yếu tố trị liệu? Yếu tố sinh hoạt? Yếu tố ăn uống? …\n\n− Những triệu chứng kèm theo? Những triệu chứng kèm theo này khi cần\n\nthiết lại phải được tiến hành khảo sát tuần tự như trên. Ví dụ như khai\nthác triệu chứng ho, bệnh nhân mô tả ho có kèm đau ngực; Dấu đau ngực\nnày bắt buộc phải được khảo sát tiếp tục như khởi phát trước hay chỉ xuất\nhiện sau khi ho, vị trí đau ngay xương ức, tính chất đau dữ dội, đau ran cả\nmặt trước ngực, giảm khi nằm yên, thở nhẹ …\n\n− Thứ tự trước sau của các triệu chứng ấy.\n\nTình hình hiện tại:\n\nNgoài việc hỏi rõ tình hình hiện tại của triệu chứng đưa bệnh nhân đến\nkhám bệnh, cần chú ý hỏi thêm những nội dung sau:\n\n3.3. Hỏi về Hàn - Nhiệt\n\nHàn nhiệt tức là hỏi bệnh nhân có sợ lạnh, có phát sốt hay không, thời\ngian ngắn, dài và sự liên quan đến các chứng trạng khác …\n\n3.3.1. Sợ lạnh\n\nBệnh mới mắc mà sợ lạnh là do Ngoại cảm phong hàn.\n\nBệnh lâu ngày, sợ lạnh kèm thêm tay chân lạnh là chứng Dương hư, Lý hàn.",
+    "candidate_types": [
+      "symptom"
+    ],
+    "matched_rules": {
+      "symptom": [
+        "\\btriệu chứng\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0010",
+    "review_focus_type": "symptom",
+    "source_ref": "90b88a27cb86a0a1",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 130",
+    "text_snippet": "130\n\n2. NộI DUNG CủA 8 CươNG LĩNH\n\n2.1. Biểu - Lý\n\nBiểu và lý là 2 cương lĩnh để tìm vị trí nông sâu của bệnh tật, đánh giá\ntiên lượng và đề ra các phương pháp chữa bệnh thích hợp (bệnh ở biểu thì phát\ntán, bệnh ở lý thì dùng phép Thanh, Ôn, Bổ …\n\n2.1.1. Biểu chứng\n\nBiểu chứng là bệnh còn ở bên ngoài, ở nông, thường xuất hiện tại gân,\nxương, cơ nhục, kinh lạc. Bệnh ngoại cảm và bệnh truyền nhiễm ở giai đoạn đầu\n(YHCT gọi là phần Vệ, Tây y gọi là giai đoạn viêm long, khởi phát).\n\nCác biểu hiện lâm sàng: Phát sốt, sợ gió, sợ lạnh, rêu lưỡi trắng, mỏng,\nmạch phù, đau đầu, đau mình, ngạt mũi, ho.\n\n2.1.2. Lý chứng\n\nLý là bệnh ở bên trong, ở sâu thường là bệnh thuộc các tạng phủ, bệnh\ntruyền nhiễm ở các giai đoạn toàn phát và có biến chứng như mất nước, mất\nđiện giải, chảy máu (YHCT gọi là phần Dinh, Khí, Huyết).\n\nCác biểu hiện lâm sàng: Sốt cao, khát, mê sảng, chất lưỡi đỏ, rêu lưỡi\nvàng, nước tiểu đỏ, nôn mữa, đau bụng, táo hay tiêu chảy, mạch trầm …\n\nBệnh ở Lý có thể từ ngoài truyền vào, có thể tà khí trúng ngay tạng phủ,\ndo tình chí làm rối loạn hoạt động các tạng phủ.\n\nSự phân biệt giữa biểu chứng hay Lý chứng thường chú ý đến có sốt cao\nhay sốt kèm theo sợ lạnh, chất lưỡi đỏ hay nhạt, rêu lưỡi vàng hay trắng, mạch\nphù hay mạch trầm …\n\nBiểu và Lý còn kết hợp với các cương lĩnh khác nhau như: Hư, thực, hàn,\nnhiệt và có sự lẫn lộn giữa biểu và lý.\n\n2.2. Hàn - Nhiệt\n\nHàn và Nhiệt là 2 cương lĩnh dùng để đánh giá tính chất của bệnh giúp\ncho người thầy thuốc chẩn đoán các loại hình của bệnh và đề ra phương pháp\nchữa bệnh hợp lý (bệnh Hàn dùng thuốc Nhiệt, bệnh Nhiệt dùng thuốc Hàn;\nNhiệt thì châm, Hàn thì cứu).\n\n2.2.1. Hàn chứng\n\nSợ lạnh thích ấm, miệng nhạt không khát, chất lưỡi nhạt, rêu lưỡi trắng\ntrơn ướt, mạch trầm trì.\n\n2.2.2. Nhiệt chứng\n\nSốt, thích mát, mặt đỏ, mắt đỏ, tay chân nóng, tiểu tiện ngắn đỏ, đại tiện\ntáo, chất lưỡi đỏ, rêu lưỡi vàng khô, mạch sác.",
+    "candidate_types": [
+      "symptom"
+    ],
+    "matched_rules": {
+      "symptom": [
+        "\\blâm sàng\\s*[:\\-]"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0011",
+    "review_focus_type": "formula",
+    "source_ref": "b6da166d6f606bd4",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 140",
+    "text_snippet": "140\n\n2.1.5. Ban sởi trong giai đoạn viêm long (Catarrhale)\n\n2.2. Chống chỉ định\n\nNôn mửa - ỉa chảy - Xuất huyết - Tình trạng Shock.\n\nChú ý:\n\n− Đối với phụ nữ hậu sản, người già hoặc trẻ em thì phải thận trọng, nên\n\ndùng lượng ít và phối hợp với thuốc bổ huyết, ích khí.\n\n− Không nên dùng kéo dài.\n\n− Mùa hè nên dùng lượng ít.\n\n− Nên uống lúc nóng.\n\n3. PHâN LOạI\n\nThường được phân làm 3 loại sau:\n\n3.1. Nhóm Tân ôn giải biểu\n\nLà dùng các vị thuốc làm ra mồ hôi nhiều, vị cay, tính ấm phối hợp với\nnhau để trị các chứng sau đây:\n\n− Phong hàn biểu chứng với sợ lạnh, sốt nhẹ, mình mẩy đau nhức, không có\n\nmồ hôi, miệng không khát, mạch phù khẩn (dùng bài Ma hoàng thang để\nphát hãn giải biểu).\n\n− Phong thủy với triệu chứng như phong hàn biểu chứng kèm thêm phù mặt\n\n(dùng bài Việt tỳ thang).\n\n− Hen suyễn do lạnh (dùng bài Ma hoàng thang).\n\n− Phong thấp: Đau nhức các khớp xương cùng với phong hàn biểu chứng\n\n(Cửu vị khương hoạt thang).\n\n3.2. Nhóm Tân lương giải biểu\n\nLà dùng các vị thuốc làm ra mồ hôi, vị cay, tính mát phối hợp với nhau để\ntrị các chứng sau đây:\n\n− Phong nhiệt biểu chứng với sốt cao, ít ra mồ hôi, miệng khát, họng đau,\n\nmạch phù sác.\n\n− Sởi ở giai đoạn đầu còn xuất hiện lờ mờ (giai đoạn viêm long).\n\nThường dùng bài Ngân kiều tán.\n\n3.3. Nhóm Giải cơ thấu biểu\nLà dùng các vị thuốc làm ra mồ hôi nhẹ, vị cay, tính mát hoặc ấm phối hợp\nvới nhau để trị các chứng sau đây:\n\n− Đau đầu, phát sốt ra mồ hôi, sợ gió, nghẹt mũi, nôn khan, rêu lưỡi trắng\n\n… mạch phù nhược (bài Quế chi thang để giải biểu và điều hòa dinh vệ).\n− Sốt nhiều, rét ít, ra mồ hôi, đau đầu, khát nước, tâm phiền mất ngủ, rêu\n\nlưỡi vàng, mạch phù hồng (Sài cát giải cơ thang).",
+    "candidate_types": [
+      "formula",
+      "contraindication"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bthường dùng bài\\s+",
+        "\\bdùng bài\\s+"
+      ],
+      "contraindication": [
+        "\\bchống chỉ định\\s*[:\\-]?"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0012",
+    "review_focus_type": "formula",
+    "source_ref": "ffa11e9a513aa7d5",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 141",
+    "text_snippet": "141\n\nBài 11\n\nTHổ PHáP\n\nMụC TIêU\n\nSau khi học xong bài này, học viên phải:\n1. Nêu được định nghĩa của Thổ pháp.\n2. Nêu được chỉ định của pháp Thổ\n\n1. ĐịNH NGHĩA\n\nThổ pháp là phương pháp dùng những vị thuốc có tác dụng gây nôn mửa,\nphối hợp thành một bài thuốc dùng để chữa các trường hợp đờm nhớt gây bế tắc\nhầu họng hoặc thức ăn bị đình trệ ở vị quản, hoặc ăn phải độc chất mà thời gian\nnhiễm độc chưa lâu\n\nChú ý:\n\n− Cấm dùng cho phụ nữ có thai.\n\n− Người hư yếu nên thận trọng.\n\n2. CHỉ ĐịNH Và CHốNG CHỉ ĐịNH\n\nChỉ định\n\n− Ngộ độc thức ăn (dùng bài thuốc Tam thánh tán: Phòng phong, Qua đế)\n\n− Thức ăn bị đình trệ ở vùng Vị quản (dùng bài thuốc Qua đế tán: Qua đế,\n\nXích tiểu đậu)\n\nChống chỉ định\n\nCác chứng tăng xuất tiết, đờm nhớt (thường gặp trong hôn mê do tai biến\nmạch não hoặc do ngộ độc thuốc sâu rầy) bởi vì có thể gây viêm phổi hít hoặc\nngạt thở do chất nôn lọt vào phế quản",
+    "candidate_types": [
+      "formula",
+      "contraindication"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bdùng bài\\s+"
+      ],
+      "contraindication": [
+        "\\bchống chỉ định\\s*[:\\-]?",
+        "\\bcấm dùng cho\\b"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0013",
+    "review_focus_type": "formula",
+    "source_ref": "b34121468c6243ac",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 142",
+    "text_snippet": "142\n\nBài 12\n\nHạ PHáP\n\nMụC TIêU\n\nSau khi học xong bài này, học viên phải:\n1. Nêu được định nghĩa của phép Hạ.\n2. Phân loại và nêu các chỉ định 04 pháp Hạ.\n\n1. ĐịNH NGHĩA\n\nPháp Hạ là phương pháp trị liệu dùng thuốc có tác dụng nhuận tràng hoặc\ntẩy xổ phối hợp với nhau thành bài thuốc biện chứng để:\n\n− Chữa táo bón (thông đại tiện).\n\n− Hạ sốt (thông tiết thực nhiệt).\n\n− Chữa cổ trướng (công trục thuỷ ẩm).\n\nChú ý:\n\nKhông dùng trị chứng táo bón ở người già yếu, mang thai, hậu sản.\n\n2. PHâN LOạI\n\nCó 4 pháp nhỏ\n\n2.1. Hàn Hạ\n\nDùng những thuốc tả hạ (tẩy xổ) có tính lạnh như Đại hoàng, Mang tiêu,\nCam toại, Ba kích, Đại kích dùng để chữa:\n\n2.2.1. Táo bón Thực nhiệt\n\nVới các triệu chứng nóng bừng ở mắt, đau đầu, rêu lưỡi vàng dày, mạch Sác.\nThường dùng Đại thừa khí thang (Đại hoàng, Mang tiêu, Chỉ thực, Hậu phát)\n\n2.2.2. Phù thủng\n\nThường dùng bài Thập táo thang (Đại táo 10 quả, Nguyên hoa, Cam\ntoại, Đại kích)",
+    "candidate_types": [
+      "formula"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bthường dùng bài\\s+",
+        "\\bdùng bài\\s+"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0014",
+    "review_focus_type": "formula",
+    "source_ref": "142d2c5871b38ff0",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 143",
+    "text_snippet": "143\n\n2.2. ôn Hạ\n\nLà dùng những thuốc Tả hạ (tẩy xổ) có tính ấm nóng như Ba đậu chế dùng\nđể chữa: Táo bón do Hàn kết:\n\nVới các triệu chứng bụng đầy trướng, tứ chi mát lạnh, rêu lưỡi trắng nhày,\nmạch trầm huyền. Thường dùng bài Tam vật bị cấp hoàn (Đại hoàng 40g, Ba\nđậu chế 40g, Can khuơng 40g) tán bột mỗi ngày uống 1,2 - 2g.\n\n2.3. Nhuận Hạ\n\nDùng thuốc có tác dụng nhuận tràng, tính bình hoặc mát như Hắc ma\nnhân, Mật ong để chữa táo bón ở người già, phụ nữ mang thai hoặc hậu sản.\nThường dùng bài Ma nhân hoàn (Hắc ma nhân 10g, Hạnh nhân 50g, Bạch\nthược 50g, Đại hoàng 40g, Hậu phát 40g, Chỉ thực 40g) tán bột làm viên mỗi\nngày uống 10g\n\n2.4. Công bổ kiêm thi\n\nDùng thuốc tả hạ (hoặc Hàn hoặc ôn) kết hợp với các thuốc sinh tân thanh\nnhiệt như Huyền sâm, Mạch môn; Tư âm dưỡng huyết như Tri mẫu, Đương qui,\nSinh địa; Bổ khí như Đảng sâm, Cam thảo để chữa:\n\n2.4.1. Đại tiện bí do sốt kéo dài\n\nThường dùng bài Tăng dịch thừa khí thang (Đại hoàng, Mang tiêu, Huyền\nsâm, Sinh địa, Mạch môn).\n\nHoặc dùng bài Tuyết cao thang (Bội tề, Hải tích bì thái nhỏ cùng hấp, làm\nthang).\n\n2.4.2. Đại tiện bí kết do chính khí hư nhuợc\n\nHoặc đi cầu ra nước trong lẫn phân táo mà sốt cao, khát nước, bụng đau,\nchói nắn, lưỡi nổi gai. Thường dùng bài Hoàng long thang (Đại thừa khí thang:\nĐảng sâm, Đương qui, Cam thảo, Sinh khương, Đại táo).\n\nĐại tiện bí mà môi lưỡi khô nứt, miệng khát uống luôn, sốt cao, bụng cứng\nđầy đau:\n\nThường dùng bài Thừa khí dưỡng dinh thang (Đại hoàng, Chỉ thực, Hậu\nphác, Tri mẫu, Đương qui, Thược dược, Sinh địa).",
+    "candidate_types": [
+      "formula",
+      "herb"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bthường dùng bài\\s+",
+        "\\bdùng bài\\s+"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0015",
+    "review_focus_type": "formula",
+    "source_ref": "3b4dca972c37f0ad",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 144",
+    "text_snippet": "144\n\nBài 13\n\nHòA PHáP\n\nMụC TIêU:\n\nSau khi học xong bài này, học viên phải:\n1. Nêu được định nghĩa của phép Hoà\n2. Phân loại và nêu được chỉ định của 03 loại Hoà.\n\nI. ĐịNH NGHĩA\n\nPháp Hòa là phương pháp dùng những thuốc có tác dụng sơ thông, điều\nhòa phối hợp với nhau thành bài thuốc biện chứng để:\n\n− Chữa các bệnh ngoại cảm thuộc bán Biểu Lý.\n\n− Phù hư khu thực trong trường hợp cái Tà, cái Thực chưa thể nhất thời\n\ntriệt tiêu được.\n\nChú ý:\n\nKhông dùng được khi bệnh đã ở Lý hoặc ở Biểu. Tuy nhiên nếu chứng ở\nbán Biểu Lý mà kiêm thêm chứng ở Biểu hoặc ở Lý thì có thể kết hợp với những\npháp khác để điều trị (như Thiếu dương chứng mà có táo bón thì dùng Tiểu sài\nhồ thang gia thêm Chỉ thực, Đại hoàng hoặc chứng Thái dương kèm Biểu chứng\nthì dùng bài Sài hồ quế chi thang).\n\nPhép Hoà ngoài vị thuốc thường dùng là Sài hồ còn bao gồm những vị\nthuốc có tác dụng hành khí giải uất hoặc phá khí giáng nghịch.\n\n2. PHâN LOạI\n\nCó 3 pháp nhỏ\n\n3.1. Hòa giải thiếu dương\n\nDùng để chữa các triệu chứng nóng rét qua lại, ngực sườn đầy tức, miệng\nđắng, họng khô, không muốn ăn, hay nôn, tâm phiền, mặt tối sầm, rêu lưỡi\ntrắng, mạch Huyền.\n\nThường dùng bài Tiểu Sài hồ với Sài hồ, Hoàng cầm, Nhân sâm, Bán hạ\nchế, Cam thảo bắc, Sinh khương, Đại táo.",
+    "candidate_types": [
+      "formula"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bthường dùng bài\\s+",
+        "\\bdùng bài\\s+"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0016",
+    "review_focus_type": "herb",
+    "source_ref": "23be1e3125dab482",
+    "document_id": "SRC-02",
+    "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+    "page_or_section": "trang 10",
+    "text_snippet": "- Cách trồng: Tréng bằng hat. thu hái hạt ở cây có\nqua từ năm thứ hai trẻ đi hoặc trồng bằng gốc vào\nmủa xuân.\n\n- Bộ phan dùng, chế biến: Dùng toàn cây, bỏ rễ.\nThu hái lúc đang ra hoa. dùng tươi hoặc phơi khô trong\nrầm mát,\n\n- Công dụng, chủ trị: Vị cay, ấm, có tác dung phát\nhan, thanh thử, tan thấp. hành thuy. Dùng chữa cảm\nnăng, sốt nóng, sợ rét, dau dau, làm ra mồ hôi.\n\n- kiêu dùng. Mỗi lần uống 6-12g dưới dạng thuốc\nham, nếu nấu nước xông thi dùng héu gấp 3 lần.\n\n- Chu ý:\n\n+ Người suy nhược cơ thé nặng đã ra nhiều mồ hôi\nkhông dùng được. Khong sắc lâu quá 15 phút.\n\n+ Tinh dau Huong nhu chủ yếu dùng trong nha khoa.\n\n- Đơn thuốc dùng Hương nhu: Hương nhu 500g,\nHậu phác (tam nước cốt Gung nướng khô) 200g, Bach\nbiển đậu sao 200g. Tán nhỏ trộn đều. Lấy 10-20g một\nlần pha với nước sôi, uống nóng. Chữa cảm sốt không\ncó mồ hôi, chân tay lạnh, nhức đầu, ia lỏng.\n\n1]",
+    "candidate_types": [
+      "formula",
+      "herb"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bđơn thuốc\\s+(?:dùng|có|chữa)\\b"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0017",
+    "review_focus_type": "herb",
+    "source_ref": "ac2ca0bcaeb6d2e5",
+    "document_id": "SRC-02",
+    "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+    "page_or_section": "trang 30",
+    "text_snippet": "- Cách tring: Thương trồng bằng giâm cành, ưa\nđất ẩm thoát nước, nơi có bóng mát. Kém chịu hạn,\núng, rét và sương muối.\n\n- Bộ phan ding va chế biến: LA bánh te, thu hái\nkhi trời khô ráo. La đem phơi nắng nhỏ hoặc sấy nhẹ\nđến khô rồi thái nhỏ hoặc tan bột dung vào lo kín.\n\n- Công dụng, chủ trị: Chữa cảm cúm nhức đầu,\nđau moi toàn thân, thuốc giúp tiêu hóa, mạnh dạ\ndày, đau bung ia chảy.\n\n- Liéu dùng: Mỗi lần dùng 6-12g dưới dạng thuốc\nsắc, có thể tan bột dùng riêng hoặc dùng trong thang\nthuốc.\n\n- Chu ý; Khi dùng vào thang thuốc nếu sắc lau sẽ\nlàm giảm tác dụng.\n\n- Đơn thuốc chữa ăn uống không tiêu, hay sôi\nbung: Hoặc hương 12g, Thạch xương bồ 12g, hoa Đại\n12g, vo Bưởi đào đốt cháy 6g. Tan bột, trộn đều uống\nmỗi lần 2g trước khi ăn 90 phút với nước ấm, ngày\n3 lần.\n\n31",
+    "candidate_types": [
+      "formula",
+      "herb"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bđơn thuốc\\s+(?:dùng|có|chữa)\\b"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0018",
+    "review_focus_type": "herb",
+    "source_ref": "1a0c35b98d4290ea",
+    "document_id": "SRC-02",
+    "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+    "page_or_section": "trang 43",
+    "text_snippet": "- Cách trồng: Trồng bằng hat vào vụ đông xuân.\n\n- Bộ phận dùng, chế biến: Lá thu hái quanh nam.\nphơi khô hay sao vàng.\n\n- Công dụng, chủ trị: Chữa mụn nhot, man ngứa,\nzona và diia long lâu ngày.\n\n- kiểu dùng: Ngày dùng từ 15-20¢ lá tươi, dưới\ndang thuốc sắc. .\n\nĐiều tri zona, mẩn ngứa, mất ngủ dùng 40g lá tươi\nsao vàng, sắc uống.\n\nĐiều trị ia lỏng lâu ngày dùng 15g lá tươi và Gừng\ntươi nướng, sao vàng, sắc uống.\n\n- Chú ý: Có 29 loại cây mang tên Đơn, mỗi địa\nphương có tên gọi và cách dùng khác nhau. Can phan\nbiệt với cây Đơn lá đồ khi sử dụng.\n\n- Bài thuốc chữa mốn ngứa, mun nhot: Cành và lâ\nĐơn lá do 20-30g, Thai lài, Bầu đất tia, lá Dau ván\ntía mỗi loại 12-15g, sắc uống ngày 3 lần.\n\n43",
+    "candidate_types": [
+      "herb"
+    ],
+    "matched_rules": {
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0019",
+    "review_focus_type": "herb",
+    "source_ref": "b82af4c30da2ddb8",
+    "document_id": "SRC-02",
+    "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+    "page_or_section": "trang 47",
+    "text_snippet": "- Cách trồng: Trồng bằng hạt, trồng vào tháng 3-4\nhoặc tháng 9-10. Cá thể trồng băng mấu ĐỐC, sau 4\ntháng là thụ hoạch được.\n\n- Bộ phận dùng, chế biến: Thường dùng lá, thu\nhoạch lá về dùng tươi hay phơi hoặc sấy khô, dùng\ntươi tốt hơn. Cũng có thể dùng cả cây bỏ rễ, cẮt nhỏ,\nphơi khô để dùng.\n\n- Công dụng, chủ tri: Tác dụng tiêu độc, chữa bệnh\nsung vú, tắc tia sữa, mụn nhọt đang sưng mủ. Còn\ndùng uống để chữa bệnh đau dạ day, ăn kém tiêu.\n\n- Liéu dùng: Đùng 10-15g lá khô dạng thuốc sắc,\nDùng 20-40g lá tươi giả với ít muối, vắt nước cốt\nuông, bã đấp chỗ viêm tây.\n\n- Đơn thuốc có Bồ céng anh:\n\n+ Chữa sung vú, tắc tia sữa: 20-40g lá tươi, rửa\nsạch, thêm ít muôi, giã nát, vắt lấy nước uống, bã\ndap lên chỗ vú sưng đau, ngày 1-2 lần. Hoặc Bồ công\nanh 120g, Sài đất 80g, lá Quýt hôi 40g, nước 600ml\nsắc còn 200ml, chia 2 lần uống sang và tối.\n\n+ Chữa đau dạ dày: Bề công anh 20g, lá Khôi 15g,\nlá Khổ sâm 10g, nước 300ml, đun sôi 15 phút, thêm\nchút đường đủ ngọt, uống 1 ngày 1 thang. Uống đợt\n10 ngày, nghỉ 3 ngày rồi uống tiếp, uống đến khi\nkhỏi bệnh,",
+    "candidate_types": [
+      "formula",
+      "herb"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bđơn thuốc\\s+(?:dùng|có|chữa)\\b"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0020",
+    "review_focus_type": "herb",
+    "source_ref": "e7b3ba980aa905d7",
+    "document_id": "SRC-02",
+    "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+    "page_or_section": "trang 51",
+    "text_snippet": "- Cach trồng: Trồng bang giâm cành. Cắt những cành\nbánh te khoanh tròn, chôn xuống đất, để nổi đoạn sau\ncùng, tưới nước déu thời kỳ dau. Tốt nhất trồng\nvào thang 2-3 va 9-10. Trồng ở bà rào làm thuốc và\nlàm cảnh.\n\n- Bộ phan dung, chế biến: Nụ hoa phơi hay sấy\nkhô, cành và lá phơi hay sấy khô. Hai hoa khi sắp né\nhoặc mới nở, màu còn trắng, chưa chuyển vàng là tốt.\n\n- Công dụng, chủ trị: Dùng chữa mụn nhọt, các\nchứng ngứa, 16, dị ứng, rôm sấy, lên đậu, lên sdi, ta ly.\n\n- Liéu dùng: Dùng 4-6g hoa hay 10-12g lá, dạng\nthuốc sắc. Có thể dùng dạng thuốc cao hay rượu\nthuốc.\n\n- Chú ý: Cân chú ý phân biệt cây Kim ngân với cây\nLa ngón (rất độc) vì có màu đây và lá tương tu.\n\n- Đơn thuốc có Kim ngân:\n\nThuốc tiêu độc tri man ngứa, mun nhọt, ban sai:\nKim ngân hoa 20g, Ké đầu ngựa lag, lá Dâu 20g. Nước\n600m] sắc còn 200ml uống một lần. Ngày uống 3 lần,\nuống đến khỏi (nếu là Kim ngân dây dùng liều 30g).\n\nD1",
+    "candidate_types": [
+      "formula",
+      "herb"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bđơn thuốc\\s+(?:dùng|có|chữa)\\b"
+      ],
+      "herb": [
+        "multiple_dosages_with_formula_context"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0021",
+    "review_focus_type": "contraindication",
+    "source_ref": "a75e80ee9c3dd25c",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 139",
+    "text_snippet": "139\n\nBài 10\n\nBáT PHáP - HãN PHáP\n\nMụC TIêU\n\nSau khi học xong bài này, học viên Phải:\n1. Nêu được định nghĩa của phép Hãn.\n2. và chống chỉ định của phép Hãn.\n3. Nêu được chỉ định của 03 phép Hãn ứng dụng trong lâm sàng.\n\n1. ĐịNH NGHĩA\n\nLà dùng các vị thuốc làm ra mồ hôi hợp thành bài thuốc biện chứng với\nmục đích đưa tà khí đang còn ở biểu phận ra ngoài.\n\nNhững vị thuốc làm ra mồ hôi thường có tính cay, mát hoặc ấm, thường\nđược gọi dưới các tên như Giải biểu phát hãn, Giải biểu phát tán hoặc Giải cơ\nthấu biểu.\n\n2. CHỉ ĐịNH Và CHốNG CHỉ ĐịNH\n\n2.1. Chỉ định\n\n2.1.1. Các bệnh do Ngoại cảm phong hàn\n\n− Cảm lạnh.\n\n− Liệt VII ngoại biên do lạnh.\n\n− Viêm mũi dị ứng do lạnh - Viêm phế quản do lạnh ở giai đọan viêm long.\n\n2.1.2. Các bệnh do Ngoại cảm phong nhiệt\n\n− Cúm.\n\n2.1.3. Các bệnh do Ngoại cảm phong thấp\n\n− Các chứng đau nhức khớp xảy ra trong các bệnh viêm nhiễm do Myxovirus\n\nnhư cúm - hoặc trong viêm gan siêu vi.\n\n2.1.4. Các bệnh do Phong thấp\n\n− Viêm cầu thận cấp.",
+    "candidate_types": [
+      "contraindication"
+    ],
+    "matched_rules": {
+      "contraindication": [
+        "\\bchống chỉ định\\s*[:\\-]?"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0022",
+    "review_focus_type": "contraindication",
+    "source_ref": "4c71c868acf46e59",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 146",
+    "text_snippet": "146\n\nBài 14\n\nTIêU PHáP\n\nMụC TIêU\n\nSau khi học xong bài này, học viên Phải:\n1. Nêu được định nghĩa của phép Tiêu.\n2. Nêu được các chỉ định và chống chỉ định của phép Tiêu.\n3. Nêu được chỉ định của 3 tác dụng của phép Tiêu ứng dụng trong lâm sàng.\n\n1. ĐịNH NGHĩA\n\nLà dùng các vị thuốc có tác dụng tiêu thực, hoạt huyết, hành khí, ù phối\nhợp thành một bài thuốc biện chứng để trị các chứng rối loạn tiêu hoự, đau do\nsung ứ huyết và các khối u\n\n2. CHỉ ĐịNH Và CHốNG CHỉ ĐịNH\n\nChỉ định:\n\n− Các chứng rối loạn tiêu hoá (thương thực).\n\n− Các chứng sưng nóng đỏ đau (huyết ứ).\n\n− Các khối u (trưng hà tích tụ).\n\nChống chỉ định:\n\n− Phụ nữ có thai (không nên dùng thuốc phá huyết).\n\n− Thể trạng suy nhược.\n\n3. PHâN LOạI CáC PHéP TIêU ứNG DụNG TRONG LâM SàNG\n\nPhép Tiêu thực đạo trệ\n\nLà dùng những vị thuốc có tính kích thích tiêu hoá phối hợp thành một bài\nthuốc biện chứng để điều trị các chứng rối loạn tiêu hoá như bụng trên căng\nđầy, nôn ợ ra thức ăn kèm đau bụng, tiêu chảy hoặc táo bón, rêu lưỡi vàng\nnhày, mạch hoạt (dùng bài Bảo hoà hoàn).",
+    "candidate_types": [
+      "formula",
+      "contraindication"
+    ],
+    "matched_rules": {
+      "formula": [
+        "\\bdùng bài\\s+"
+      ],
+      "contraindication": [
+        "\\bchống chỉ định\\s*[:\\-]?"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0023",
+    "review_focus_type": "contraindication",
+    "source_ref": "1f83b0a357413911",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 148",
+    "text_snippet": "148\n\nBài 15\n\nTHANH PHáP\n\nMụC TIêU\n\nSau khi học xong bài này, học viên phải:\n1. Nêu được định nghĩa của phép Thanh.\n2. Nêu được các chỉ định và chống chỉ định của phép Thanh.\n3. Nêu được chỉ định của 8 phép Thanh ứng dụng trong lâm sàng.\n\n1. ĐịNH NGHĩA\n\nLà dùng các vị thuốc có tính Hàn - Lương có tác dụng thanh nhiệt, tả hỏa,\nchỉ khát, sinh tân hoặc trừ thấp hợp thành một bài thuốc biện chứng để chữa\nnhững chứng bệnh thuộc về Hoả Nhiệt ở Lý phận.\n\n2. CHỉ ĐịNH Và CHốNG CHỉ ĐịNH\n\nChỉ định:\n\nSốt cao hoặc sốt kéo dài và những triệu chứng liên quan tới sốt như: Mất\nnước - Rối loạn tri giác - Co giật - Xuất huyết.\n\nChống chỉ định (tương đối)\n\nSuy nhược cơ thể - ỉa chảy mạn tính - Thiếu máu - Hậu sản.\n\nChú ý:\n\n− Không nên dùng lâu ngày.\n\n− Đối với các vị thuốc đắng, lạnh nếu dùng lâu ngày nên kết hợp với Bạch\n\ntruật, Cam thảo để tránh nê trệ.\n\n3. PHâN LOạI\n\nThường được phân thành 8 nhóm chính sau đây:\n\nNhóm Thanh khí:\n\nPhối hợp các vị thuốc thanh nhiệt tả hỏa có tính cay hoặc đắng lạnh để\nchữa các chứng sốt, thường được phân thành 3 nhóm như:",
+    "candidate_types": [
+      "contraindication"
+    ],
+    "matched_rules": {
+      "contraindication": [
+        "\\bchống chỉ định\\s*[:\\-]?"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0024",
+    "review_focus_type": "contraindication",
+    "source_ref": "6c7b9f3655106e55",
+    "document_id": "SRC-01",
+    "file_name": "SRC-01_YLyYHCT_2008.pdf",
+    "page_or_section": "trang 150",
+    "text_snippet": "150\n\nBài 16\n\nôN PHáP\n\nMụC TIêU\n\nSau khi học xong bài này, học viên Phải:\n\n1. Nêu được định nghĩa của phép ôn.\n\n2. Nêu được các chỉ định và chống chỉ định của phép ôn.\n\n3. Nêu được 6 chỉ định của phép ôn ứng dụng trong lâm sàng.\n\n1. ĐịNH NGHĩA\n\nLà dùng các vị thuốc cay nóng có tác dụng tán Hàn thông Dương phối hợp\nthành bài thuốc biện chứng để chữa các chứng suy tuần hòan cấp, rối loạn tiêu\nhoá do lạnh, bế kinh hoặc đau do lạnh.\n\n2. CHỉ ĐịNH Và CHốNG CHỉ ĐịNH\n\nChỉ định:\n\n− Đau do lạnh (Hàn tà xâm phạm Kinh lạc).\n\n− Rối loạn tiêu hoá do lạnh (Hàn tà xâm phạm phủ Vị Trường)\n\n− Tiêu chảy mạn tính do rối loạn hấp thu (Tỳ thận dương hư).\n\n− Hôn mê bất tỉnh hoặc suy tuần hòan cấp (đờm mê tâm khiếu hoặc vong\n\nDương).\n\n− Rối loạn kinh nguyệt do lạnh.\n\nChống chỉ định:\n\n− Chân nhiệt giả hàn (Shock do nhiễm trùng).\n\n− Âm hư - Huyết hư (suy nhược cơ thể do viêm nhiễm mạn tính.. thiếu máu).\n\n3. ứNG DụNG PHéP ôN TRONG LâM SàNG:\n\nÔn kinh khử hàn:\n\nLà dùng các vị thuốc hành khí, hoạt huyết có tính ấm nóng phối hợp thành\nbài thuốc biện chứng để chữa chứng tay chân, các khớp đau do lạnh, ngày nhẹ\nđêm nặng đi lại khó khăn (dùng bài Đương quy tứ nghịch thang).",
+    "candidate_types": [
+      "symptom",
+      "formula",
+      "contraindication"
+    ],
+    "matched_rules": {
+      "symptom": [
+        "\\blâm sàng\\s*[:\\-]"
+      ],
+      "formula": [
+        "\\bdùng bài\\s+"
+      ],
+      "contraindication": [
+        "\\bchống chỉ định\\s*[:\\-]?"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  },
+  {
+    "review_id": "REV-0025",
+    "review_focus_type": "contraindication",
+    "source_ref": "8dfafd3ba2a6d8e3",
+    "document_id": "SRC-02",
+    "file_name": "SRC-02_SoTayThuocNam_2005.pdf",
+    "page_or_section": "trang 36",
+    "text_snippet": "- Cách trồng: Trồng bằng Cây con vào mùa xuân.\n\n- Bộ phận dùng, chế biến, Thường dùng rễ tươi\nhoặc lá tươi. Giã nát rễ hoặc lá tươi, cho thêm Ít\nmuối, thêm lá Dâm bụt hoặc củ Khoai sọ sống (trọng\nlượng bằng nhau), giã nát trộn đều đấp lân vết\nthương, vết loét, nơi sưng tay, chốc đầu, cham (ngây\n1-2 lần, mỗi lần 10-15 phút).\n\n- Công dụng, liều dùng: Chữa các bệnh ngoài da,\nvết thương, vết loét, mụn nhọt sưng tấy chưa có mủ,\nchữa ghé và chữa rắn độc cắn (giã đắp, cấm uống),\n\n- tiểu dùng: Tùy theo diện tích viêm tấy mà tăng\ngiảm liều lượng thuốc. Dùng nước rễ Bạch hoa xà sắc\nđặc để bội chữa ghẻ.\n\n+ Ré cây có chất Plumbagin mùi hắc và gay xung\nhuyết da, gây bỏng đa, vì vậy khi đắp lên vết thương\nnếu thấy chỗ đắp nóng rat thì phải bỏ ra ngay.\n\n+ Không dùng cho phụ nữ có thai bằng đường\nuống. Thuốc gây say thai.\n\n- Cây dé nhầm lần: La Bach hoa xà mới nhìn dé\nnhầm với lá cây Hoa nhài, nhưng lá cây Nhài gân\nphụ mặt dưới có lông, lá Bạch hoa xà không có lông.\n\n- Don thuôc có Bach hoa xé chia bong gân, da thit\nbam tim, dau nhức cơ xương khớp: Rễ Bach hoa xà\n10-15g, đun sôi kỹ trong 4 giờ, lấy nước uống, có thể\nngâm với rượu để bóp ngoài.\n\nđể",
+    "candidate_types": [
+      "contraindication"
+    ],
+    "matched_rules": {
+      "contraindication": [
+        "\\bkhông dùng cho\\b"
+      ]
+    },
+    "decision": null,
+    "entities": [],
+    "relations": [],
+    "reviewed": false,
+    "review_note": ""
+  }
+]

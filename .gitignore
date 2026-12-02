@@ -1,0 +1,10 @@
+/.env
+/venv-data/
+/archive/
+/data/
+/delta-tables/
+/checkpoints/
+desktop.ini
+__pycache__/
+*.pyc
+*.pyo

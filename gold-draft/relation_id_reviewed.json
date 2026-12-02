@@ -1,0 +1,1081 @@
+{
+  "metadata": {
+    "stage": "relation_business_review",
+    "primary_policy": "true = triệu chứng/dấu hiệu được liệt kê trực tiếp trong mục Triệu chứng của disease/syndrome; false = chỉ xuất hiện trong ngữ cảnh liên quan.",
+    "reviewed": true
+  },
+  "formula_herb": [
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0001",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Thục địa"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0002",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Hoài sơn"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0008",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Miết giáp"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0003",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Sơn thù"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0004",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Đan bì"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0005",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Trạch tả"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0006",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Phục linh"
+    },
+    {
+      "formula_id": "FORM-0001",
+      "herb_id": "HERB-0007",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "herb_name": "Mẫu lệ"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0009",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Mạch môn"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0010",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "A giao"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0011",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Sinh mẫu lệ"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0012",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Sinh quy bản"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0013",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 2,
+      "dosage_unit": "quả",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Kê tử hoàng"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0014",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Bạch thược"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0015",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Ngũ vị tử"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0016",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 10,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Sinh miết giáp"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0017",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Can địa hoàng"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "herb_id": "HERB-0018",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "herb_name": "Chích cam thảo"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0020",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Bán hạ chế"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0022",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 8,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Trần bì"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0006",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Phục linh"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0023",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Cam thảo"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0025",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Đảng sâm"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0024",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Đởm nam tinh"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0026",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 4,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Trúc nhự"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0027",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Xương bồ"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0019",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Đại táo"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "herb_id": "HERB-0021",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 3,
+      "dosage_unit": "lát",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "herb_name": "Sinh khương"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0020",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "herb_name": "Bán hạ chế"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0028",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "herb_name": "Thiên ma"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0029",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "herb_name": "Bạch truật"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0030",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 12,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "herb_name": "Bạch linh"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0022",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "herb_name": "Trần bì"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "herb_id": "HERB-0023",
+      "role_in_formula": null,
+      "note": null,
+      "dosage_amount": 6,
+      "dosage_unit": "g",
+      "dosage_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "herb_name": "Cam thảo"
+    }
+  ],
+  "formula_disease": [
+    {
+      "formula_id": "FORM-0001",
+      "disease_id": "DIS-0001",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Lục vị địa hoàng hoàn",
+      "disease_name": "Can thận âm hư"
+    },
+    {
+      "formula_id": "FORM-0002",
+      "disease_id": "DIS-0001",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ],
+      "formula_name": "Đại định phong châu",
+      "disease_name": "Can thận âm hư"
+    },
+    {
+      "formula_id": "FORM-0003",
+      "disease_id": "DIS-0002",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Đạo đàm thang",
+      "disease_name": "Phong đàm"
+    },
+    {
+      "formula_id": "FORM-0004",
+      "disease_id": "DIS-0002",
+      "effectiveness_note": null,
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ],
+      "formula_name": "Bán hạ bạch truật thiên ma thang",
+      "disease_name": "Phong đàm"
+    }
+  ],
+  "disease_symptom": [
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0001",
+      "symptom_name": "Bán thân bất toại",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0002",
+      "symptom_name": "Chân tay cứng đờ",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0003",
+      "symptom_name": "Nói ngọng",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0004",
+      "symptom_name": "miệng méo",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0005",
+      "symptom_name": "Đau đầu",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0006",
+      "symptom_name": "hoa mắt",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0007",
+      "symptom_name": "chóng mặt",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0001",
+      "disease_name": "Can thận âm hư",
+      "symptom_id": "SYM-0008",
+      "symptom_name": "ù tai",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0003",
+          "source_ref": "febdf31d53df3782",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 81"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0001",
+      "symptom_name": "Bán thân bất toại",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0003",
+      "symptom_name": "Nói ngọng",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0004",
+      "symptom_name": "miệng méo",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0009",
+      "symptom_name": "Chân tay tê dại",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0010",
+      "symptom_name": "Chân tay nặng nề",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0011",
+      "symptom_name": "khó cử động",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0012",
+      "symptom_name": "Nặng đầu",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0006",
+      "symptom_name": "hoa mắt",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0007",
+      "symptom_name": "chóng mặt",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    },
+    {
+      "disease_id": "DIS-0002",
+      "disease_name": "Phong đàm",
+      "symptom_id": "SYM-0013",
+      "symptom_name": "Mạch huyền hoạt hoặc phù hoạt",
+      "is_primary": true,
+      "reviewed": true,
+      "review_note": "Tạm gán true theo policy: relation được Human Review trích từ mục Triệu chứng. Reviewer cần xác nhận.",
+      "source_evidence": [
+        {
+          "review_id": "REV-0004",
+          "source_ref": "75339fa35b88c1dc",
+          "document_id": "SRC-09",
+          "file_name": "SRC-09_QD5013_2020.pdf",
+          "page_or_section": "trang 83"
+        }
+      ]
+    }
+  ]
+}
