@@ -6,6 +6,7 @@ Transform: existing cleaning.py executed as distributed Spark Python UDF;
 Write: optional NEW Spark candidate tables under lakehouse-v2-dev only.
 
 --mode check: NO WRITES. --mode commit: create-or-semantic-verify only.
+--mode bronze-check: read and validate only the Bronze snapshot and its manifest.
 Airflow uses silver, gold and verify to report separate stages.
 One Spark driver at a time. Do not use as concurrent/multi-writer production ETL.
 """
@@ -320,6 +321,10 @@ def main(mode):
     try:
         if mode == "verify":
             verify_targets(spark)
+        elif mode == "bronze-check":
+            bronze = read_bronze(spark)
+            read_main_registry(spark, bronze)
+            print(", ".join(sorted(EXPECTED_BRONZE)), flush=True)
         else:
             bronze = read_bronze(spark)
             if mode == "gold":
@@ -345,6 +350,10 @@ def main(mode):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=("check", "commit", "silver", "gold", "verify"), default="check")
+    parser.add_argument(
+        "--mode",
+        choices=("check", "bronze-check", "commit", "silver", "gold", "verify"),
+        default="check",
+    )
     args = parser.parse_args()
     main(args.mode)

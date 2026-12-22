@@ -56,81 +56,35 @@ def split_text(
     max_chars: int = MAX_CHARS,
     overlap_chars: int = OVERLAP_CHARS,
 ):
-    """
-    Chia text thành các chunk theo kích thước ký tự.
-
-    Ưu tiên cắt tại khoảng trắng để tránh
-    cắt giữa một từ tiếng Việt.
-    """
-
     text = normalize_chunk_text(text)
-
-    if not text:
-        return []
-
-    if len(text) <= max_chars:
-        return [text]
-
+    if not text:  return []
+    if len(text) <= max_chars:  return [text]
     chunks = []
-
     start = 0
     text_length = len(text)
-
     while start < text_length:
-
-        end = min(
-            start + max_chars,
-            text_length,
-        )
-
-        # Nếu chưa tới cuối text,
-        # ưu tiên lùi về khoảng trắng gần nhất.
+        end = min(start + max_chars, text_length,)
         if end < text_length:
-
             split_position = text.rfind(
                 " ",
                 start,
                 end,
             )
-
-            # Chỉ dùng vị trí cắt nếu
-            # không làm chunk quá ngắn.
-            if (
-                split_position
-                > start + max_chars // 2
-            ):
+            if (split_position > start + max_chars // 2):
                 end = split_position
-
         chunk = text[
             start:end
         ].strip()
-
         if chunk:
             chunks.append(chunk)
-
         if end >= text_length:
             break
-
-        # overlap để không mất ngữ cảnh
-        next_start = max(
-            end - overlap_chars,
-            start + 1,
-        )
-
+        next_start = max(end - overlap_chars,start + 1,)
         # Không bắt đầu giữa một từ
-        next_space = text.find(
-            " ",
-            next_start,
-        )
-
-        if (
-            next_space != -1
-            and next_space < end
-        ):
+        next_space = text.find(" ",next_start,)
+        if (next_space != -1 and next_space < end):
             next_start = next_space + 1
-
         start = next_start
-
     return chunks
 
 

@@ -32,30 +32,21 @@ def get_silver_passages(
     document_id: str,
     version: str,
 ):
-    """
-    Lấy toàn bộ Silver passages của đúng
-    document/version đã rag_ready.
-    """
-
     query = urlencode(
         {
             "version": version,
         }
     )
-
     url = (
         f"{API_BASE_URL}"
         f"/sources/{document_id}"
         f"/silver-passages?{query}"
     )
-
     response = requests.get(
         url,
         timeout=60,
     )
-
     response.raise_for_status()
-
     return response.json()
 
 

@@ -1,3 +1,5 @@
+from threading import Lock
+
 from sentence_transformers import (
     SentenceTransformer,
 )
@@ -10,6 +12,7 @@ from rag.config import (
 
 
 _model = None
+_model_lock = Lock()
 
 
 def get_embedding_model():
@@ -19,19 +22,11 @@ def get_embedding_model():
 
     global _model
 
-    if _model is None:
-
-        print(
-            "Loading embedding model:",
-            EMBEDDING_MODEL_NAME,
-        )
-
-        _model = SentenceTransformer(
-            EMBEDDING_MODEL_NAME,
-            device="cpu",
-        )
-
-    return _model
+    with _model_lock:
+        if _model is None:
+            print("Loading embedding model:", EMBEDDING_MODEL_NAME)
+            _model = SentenceTransformer(EMBEDDING_MODEL_NAME, device="cpu")
+        return _model
 
 
 def prepare_passage_text(

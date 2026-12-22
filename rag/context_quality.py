@@ -1,3 +1,5 @@
+import re
+
 REQUIRED_SOURCE_FIELDS = [
     "source_label",
     "score",
@@ -118,9 +120,13 @@ def validate_context_package(
         start=1,
     ):
 
-        for field in (
-            REQUIRED_SOURCE_FIELDS
-        ):
+        is_web = source.get("source_kind") == "web"
+        required_fields = ("source_label", "score", "chunk_id", "pmid", "title", "url") if is_web else REQUIRED_SOURCE_FIELDS
+        if is_web:
+            pmid = str(source.get("pmid", ""))
+            if not re.fullmatch(r"[0-9]{1,12}", pmid) or source.get("url") != f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/":
+                issues.append(f"SOURCE-{index} có liên kết PubMed không hợp lệ.")
+        for field in required_fields:
 
             value = source.get(
                 field

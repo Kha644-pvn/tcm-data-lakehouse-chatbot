@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import os
 import re
+from collections.abc import Callable
 from api.services.manifest_service import retired_source_ids
 
 from rag.context_builder import build_context
@@ -16,13 +17,21 @@ from rag.answer_output_guard import check_answer_output, fold
 from rag.context_quality import validate_context_package
 from rag.community_question import ChapterRequest, reference_request
 from rag.community_reference import answer_chapter
-from rag.conversation import SOURCE_LABEL, ClarifyingQuestion, HistoryMessage, SearchQuestion, interpret_question
+from rag.disease_comparison import compare_diseases
+from rag.conversation import (
+    SOURCE_LABEL, ClarifyingQuestion, HistoryMessage, SearchQuestion, interpret_question, unique_page_source,
+)
+from rag.knowledge_lookup import RelationshipRequest, answer_relationship, relationship_request
+from rag.page_lookup import PageRequest, answer_page, page_request
 from rag import document_transcription as transcription
 from rag import treatment_lookup as treatment
 from rag.hybrid_service import REAL_DOCS
 from rag.medical_guidance import care_guidance
 from rag.ollama_client import chat_with_evidence
-from rag.section_question import IngredientQuestion, SectionQuestion, TopicSelection, ingredient_question, section_question, topic_declaration
+from rag.section_question import (
+    DiseaseComparison, IngredientQuestion, IngredientUses, SectionQuestion, TopicSelection, disease_comparison,
+    ingredient_question, ingredient_uses, section_question, topic_declaration,
+)
 from rag.symptom_intake import IntakeReply, assess_symptoms
 from rag.symptom_reference import compare_symptoms
 
@@ -72,9 +81,14 @@ def answer_question(
     manifest_id=None,
     passage_id=None,
     history: list[HistoryMessage] | None = None,
-    interpretation: SearchQuestion | ClarifyingQuestion | IntakeReply | ChapterRequest | SectionQuestion | IngredientQuestion | TopicSelection | None = None,
+    interpretation: (
+        SearchQuestion | ClarifyingQuestion | IntakeReply | ChapterRequest | SectionQuestion
+        | IngredientQuestion | IngredientUses | TopicSelection | DiseaseComparison
+        | RelationshipRequest | PageRequest | None
+    ) = None,
     context_package: dict | None = None,
     response_preferences: str | None = None,
+    context_builder: Callable[..., dict] | None = None,
 ):
     base = {
         "query": query_text,
@@ -92,11 +106,26 @@ def answer_question(
         symptoms = None
         for message in history or ():
             if message.role == "user":
-                prior = assess_symptoms(message.content, symptoms)
+                prior = assess_symptoms(
+                    message.content, symptoms,
+                    academic_relation=bool(relationship_request(message.content)),
+                )
                 symptoms = prior.state if prior else None
-        interpretation = assess_symptoms(query_text, symptoms)
+        relationship = relationship_request(query_text) if context_package is None else None
+        interpretation = assess_symptoms(query_text, symptoms, academic_relation=bool(relationship))
         if interpretation is None and context_package is None:
-            if member := ingredient_question(query_text):
+            prior_sources = next((message.sources for message in reversed(history or ())
+                                  if message.role == "assistant"), ())
+            page = page_request(query_text, source=unique_page_source(query_text, prior_sources))
+            if page:
+                interpretation = page
+            elif relationship:
+                interpretation = relationship
+            elif comparison := disease_comparison(query_text):
+                interpretation = comparison
+            elif uses := ingredient_uses(query_text):
+                interpretation = uses
+            elif member := ingredient_question(query_text):
                 previous = next((message.content for message in reversed(history or []) if message.role == "user"), "")
                 subject = member.topic or topic_declaration(previous)
                 if not subject:
@@ -143,6 +172,17 @@ def answer_question(
         return {**base, "status": "topic_selected", "answer": f"Đang tra cứu **{interpretation.heading}**. Bạn có thể hỏi tiếp về nguyên nhân, triệu chứng hoặc mục thuốc."}
 
     scope = {"document_id": document_id, "version": version, "manifest_id": manifest_id, "passage_id": passage_id}
+    if isinstance(interpretation, PageRequest):
+        return {**base, **answer_page(interpretation, document_ids=document_ids, **scope)}
+    if isinstance(interpretation, RelationshipRequest):
+        result = answer_relationship(interpretation, method=method, document_ids=document_ids, **scope)
+        return {**base, **(result or {"status": "insufficient_context", "answer": ABSTAIN})}
+    if isinstance(interpretation, DiseaseComparison):
+        return {**base, **compare_diseases(interpretation, method=method, document_ids=document_ids, **scope)}
+    if isinstance(interpretation, IngredientUses):
+        return {**base, **treatment.answer_ingredient_uses(
+            interpretation, method=method, document_ids=document_ids, **scope,
+        )}
     if isinstance(interpretation, ChapterRequest):
         guidance = care_guidance(query_text)
         review = answer_chapter(interpretation, document_ids=document_ids, **scope)
@@ -227,7 +267,8 @@ def answer_question(
         retrieval_options["evidence_terms"] = interpretation.evidence_terms
     package = context_package
     if package is None:
-        package = build_context(query_text=retrieval_query, method=method, top_k=1 if section else top_k, **retrieval_options)
+        retrieve = context_builder or build_context
+        package = retrieve(query_text=retrieval_query, method=method, top_k=1 if section else top_k, **retrieval_options)
     if source is not None and any(
         any(item.get(key) != value for key, value in scope.items()) for item in package.get("sources", [])
     ):
@@ -277,6 +318,9 @@ def answer_question(
     last_guard_issues: list[str] = []
 
     profile_options = {"response_preferences": response_preferences} if response_preferences else {}
+    external_evidence = any(source.get("source_kind") == "web" for source in source_by_label.values())
+    if external_evidence:
+        profile_options["external_evidence"] = True
     # Two attempts maximum. A contradictory answer must never be returned as
     # "answered", even when every SOURCE label technically exists.
     for attempt in (1, 2):
@@ -329,8 +373,7 @@ def answer_question(
                 context=package['context'],
             )
             if (
-                managed_session
-                and not DOSAGE_REQUEST.search(query_text)
+                (external_evidence or (managed_session and not DOSAGE_REQUEST.search(query_text)))
                 and DOSAGE_DETAIL.search(normalized)
             ):
                 last_guard_issues.append("unsolicited_dosage_details")

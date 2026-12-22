@@ -59,6 +59,10 @@ def clear_session(session_id: Annotated[SessionToken, Header(alias="X-YHCT-Sessi
 
 @router.post("/answer")
 def generate_rag_answer(request: RagAnswerRequest):
+    return run_answer(request, sessions, answer_question)
+
+
+def run_answer(request: RagAnswerRequest, store: SessionStore, answerer):
     if not request.query.strip():
         raise HTTPException(status_code=400, detail="Query không được rỗng.")
     options = {
@@ -68,9 +72,9 @@ def generate_rag_answer(request: RagAnswerRequest):
     }
     try:
         if request.session_id is not None:
-            with sessions.use(request.session_id) as dialogue:
-                return dialogue.respond(request.query, answer_question, **options)
-        return answer_question(
+            with store.use(request.session_id) as dialogue:
+                return dialogue.respond(request.query, answerer, **options)
+        return answerer(
             query_text=request.query, history=request.history, **options,
         )
     except SessionExpired:

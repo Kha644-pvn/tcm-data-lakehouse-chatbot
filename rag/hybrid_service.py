@@ -15,6 +15,7 @@ from __future__ import annotations
 import math
 from collections import Counter
 from functools import lru_cache
+from threading import Lock
 from typing import Optional, Sequence
 
 from rag.hybrid_probe import (
@@ -30,18 +31,25 @@ CANDIDATE_K = 50
 RRF_K = 60
 DENSE_WEIGHT = 1.0
 BM25_WEIGHT = 2.0
+_corpus_lock = Lock()
 
 
 @lru_cache(maxsize=1)
-def _get_corpus():
+def _load_corpus():
     """Lazy, once-per-process snapshot of real YHCT payloads and BM25 index."""
     records, by_chunk, by_exact = load_real_points()
     return records, by_chunk, by_exact, BM25Index(records)
 
 
+def _get_corpus():
+    with _corpus_lock:
+        return _load_corpus()
+
+
 def clear_hybrid_cache():
     """Call after reindexing if the API process is not restarted."""
-    _get_corpus.cache_clear()
+    with _corpus_lock:
+        _load_corpus.cache_clear()
 
 
 def _validate_scope(*, document_id, document_ids):

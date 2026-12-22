@@ -92,11 +92,17 @@ class ChapterFacet:
 
 MAJOR_PREFIX = re.compile(
     r"^[ivxl|]+\s*[.,:)]\s*|^[ivxl|1]+\s*[.,:)]?\s+(?="
-    r"(?:dinh nghia|dai cuong|nguyen nhan|the benh|cac the|phan loai|"
+    r"(?:dinh nghia|dai cuong|nguyen nhan|trieu chung|bieu hien|lam sang|the benh|cac the|phan loai|"
     r"phong (?:benh|ngua|tranh)|goi y|tai lieu)\b)"
 )
 CLASSIFICATION = re.compile(r"^(?:the benh|cac the (?:benh|lam sang)|phan loai)\b")
-CAUSE_HEADING = re.compile(r"^(?:dinh nghia va )?nguyen nhan(?:\s*[:.]|$)|^dinh nghia va nguyen nhan\b")
+CAUSE_HEADING = re.compile(
+    r"^(?:dinh nghia va )?nguyen nhan(?:(?: va|,) (?:co che(?: benh sinh)?|benh sinh))?"
+    r"(?: theo (?:y hoc (?:co truyen|hien dai)|yhct|yhhd))?(?:\s*[:.]|$)"
+    r"|^dinh nghia va nguyen nhan\b"
+)
+CLINICAL_HEADING = re.compile(r"^lam sang\s*[:.]?$")
+CLINICAL_END = re.compile(r"^(?:can lam sang|chan doan|bien chung|tien trien|dieu tri|phong benh)\b")
 PREVENTION_HEADING = re.compile(r"^(?:phong benh|phong ngua|du phong|phong tranh)(?:\s*[:.]|$)")
 PREVENTION_RECIPE = re.compile(r"\b(?:ruou|uong|sac lay|dung thuoc|ngam|giot|(?:nho|gio) mui|nuoc toi|nhung bai thuoc)\b")
 
@@ -106,14 +112,16 @@ def _mostly_uppercase(title):
     return bool(letters) and sum(char.isupper() for char in letters) / len(letters) >= 0.8
 
 
-def _heading(line, following, in_treatment):
+def _heading(line, following, in_treatment, *, facet_titles=False):
     """Return chapter title when adjacent structural headings identify it."""
     if re.search(r"\.{3,}|_{3,}", line):
         return None
     token = CHAPTER_START.match(fold(line))
     if token and fold(line).startswith("bai "):
         title = re.sub(r"^\S+\s+\d+[.:]\s+", "", line)
-        if not in_treatment and (title.isupper() or (following and fold(following[0]) == "muc tieu")):
+        introduction = fold(following[0]) if following else ""
+        if not in_treatment and (title.isupper() or introduction == "muc tieu"
+                                 or (facet_titles and INTRO.match(introduction))):
             return title, 0
         return None
     parts = NUMBERED.fullmatch(line)
@@ -124,6 +132,11 @@ def _heading(line, following, in_treatment):
     for offset, next_line in enumerate(following):
         if INTRO.match(fold(next_line)):
             return " ".join(parts), offset
+        if facet_titles and not (MAJOR_PREFIX.match(fold(line)) or TOPIC_BOUNDARY.match(fold(title))
+                                 or SYMPTOM_HEADING.match(fold(title)) or CLINICAL_END.match(fold(title))):
+            next_heading = MAJOR_PREFIX.sub("", fold(_body(next_line)))
+            if CAUSE_HEADING.match(next_heading) or SYMPTOM_HEADING.match(next_heading):
+                return " ".join(parts), offset
         if not next_line.isupper() or len(next_line) > 120 or not (
             next_line.startswith("(") or fold(next_line).startswith(("va ", "hoac "))
         ):
@@ -197,7 +210,7 @@ def parse_chapter_facets(pages):
             if index <= skip_title_until:
                 continue
             following = lines[index + 1:index + 4]
-            chapter = _heading(line, following, False)
+            chapter = _heading(line, following, False, facet_titles=True)
             folded = fold(line)
             major = MAJOR_PREFIX.match(folded)
             body = _body(line)
@@ -206,7 +219,11 @@ def parse_chapter_facets(pages):
             prevention = PREVENTION_HEADING.match(heading)
             cause = CAUSE_HEADING.match(heading)
             classification = CLASSIFICATION.match(heading)
-            if chapter or major or prevention or cause or classification:
+            symptoms = (major or kind != "classification") and (
+                SYMPTOM_HEADING.match(heading) or CLINICAL_HEADING.match(heading)
+            )
+            ends_clinical = kind == "symptoms" and (CLINICAL_END.match(heading) or DRUG_START.match(key))
+            if chapter or major or prevention or cause or classification or symptoms or ends_clinical:
                 if pending and disease:
                     yield content_facet(page, pending)
                 pending = []
@@ -218,8 +235,9 @@ def parse_chapter_facets(pages):
                     kind = ""
                 else:
                     kind = ("prevention" if prevention else "cause" if cause else
-                            "classification" if classification else "")
-                    if kind in {"prevention", "cause"} and ":" in line:
+                            "classification" if classification else "symptoms" if symptoms else "")
+                    reading_symptoms = kind == "symptoms"
+                    if kind in {"prevention", "cause", "symptoms"} and ":" in line:
                         if inline := line.split(":", 1)[1].strip():
                             pending.append(inline)
                 continue
@@ -248,7 +266,7 @@ def parse_chapter_facets(pages):
                             pending.append(inline)
                 elif reading_symptoms:
                     pending.append(line)
-            elif kind in {"prevention", "cause"}:
+            elif kind in {"prevention", "cause", "symptoms"}:
                 if TREATMENT_START.fullmatch(key) or DRUG_START.match(key):
                     if pending:
                         yield ChapterFacet(disease, kind, page, " ".join(pending))

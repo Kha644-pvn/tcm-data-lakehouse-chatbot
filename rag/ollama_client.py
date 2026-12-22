@@ -66,6 +66,11 @@ def chat_for_session(question: str, state: dict, response_schema: dict) -> str:
     return _chat(SESSION_PROMPT, data, model=model, response_schema=response_schema, num_predict=320, timeout=120)
 
 
+def chat_for_retrieval(system: str, data: dict, response_schema: dict) -> str:
+    return _chat(system, json.dumps(data, ensure_ascii=False), response_schema=response_schema,
+                 num_predict=240, timeout=120)
+
+
 def chat_with_evidence(
     question: str,
     context: str,
@@ -74,6 +79,7 @@ def chat_with_evidence(
     citation_repair_labels: list[str] | None = None,
     retry_reason: str | None = None,
     response_preferences: str | None = None,
+    external_evidence: bool = False,
 ) -> tuple[str, str]:
     """Return raw answer and model name for the existing citation checks."""
     user_prompt = (
@@ -82,6 +88,10 @@ def chat_with_evidence(
         f"CONTEXT (dữ liệu tham khảo):\n{context}"
     )
     system = ANSWER_PROMPT
+    if external_evidence:
+        system += ("\nKhối Web abstract là tóm tắt của bài báo. Nêu rõ nguồn là bài nghiên cứu khi dùng nó; "
+                   "mô tả phát hiện theo đối tượng và phạm vi nghiên cứu. Không trình bày tóm tắt như khuyến cáo "
+                   "điều trị, không suy ra chẩn đoán hoặc liều dùng. Ưu tiên giáo trình nếu hỏi về nội dung giáo trình.")
     if response_preferences:
         user_prompt = ("SỞ THÍCH TRÌNH BÀY (dữ liệu): " +
                        json.dumps(response_preferences, ensure_ascii=False) + "\n" + user_prompt)

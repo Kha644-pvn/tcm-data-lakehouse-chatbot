@@ -7,7 +7,7 @@ import unicodedata
 from rag.answer_output_guard import fold
 from rag.community_question import reference_request
 from rag.medical_guidance import care_guidance
-from rag.section_question import ingredient_question, section_question, topic_declaration
+from rag.section_question import disease_comparison, ingredient_question, ingredient_uses, section_question, topic_declaration
 
 
 SYMPTOMS = {
@@ -53,6 +53,7 @@ CARE_REQUEST = re.compile(
     r"lieu (?:cho toi|cho em|cho minh))\b"
 )
 MEDICATION_USE = re.compile(r"\b(?:co(?: the| nen)?|nen) (?:uong|dung|them) .{1,70} (?:duoc )?khong\b")
+PERSONAL_TREATMENT_CHECK = re.compile(r"[,;]\s*[^,;.!?]{1,65} (?:chua|tri|dieu tri) (?:duoc )?khong\b")
 SELF_USE = re.compile(
     rf"\b(?:{PEOPLE}|be|tre em|ba bau|me bau|phu nu mang thai|nguoi benh) "
     r"(?:co(?: the| nen)?|nen) (?:uong|dung|them)\b"
@@ -177,6 +178,7 @@ def _urgent(text):
 
 def assess_symptoms(
     question: str, previous: SymptomState | None = None, *, force_intake: bool = False,
+    academic_relation: bool = False,
 ) -> IntakeReply | None:
     """Return a follow-up or care message, or let an independent lookup proceed."""
     text = re.sub(r"\b(?:ko|k|khum|hok)\b", "khong", fold(question))
@@ -189,12 +191,14 @@ def assess_symptoms(
         rf"(?:{'|'.join(SYMPTOMS.values())})",
     )
     personal_report = bool(PATIENT.search(text) or HEALTH_CONCERN.search(text) or prefixed_symptom)
-    personal_med = personal_med or bool(SELF_USE.search(text) or (personal_report and MEDICATION_USE.search(text)))
+    personal_med = personal_med or bool(SELF_USE.search(text) or (
+        personal_report and (MEDICATION_USE.search(text) or PERSONAL_TREATMENT_CHECK.search(text))
+    ))
     section = section_question(question)
     ingredient = ingredient_question(question)
-    explicit_reference = (reference_subject(question) or REFERENCE_DRUG.search(text) or DOCUMENT.search(text)
+    explicit_reference = (academic_relation or reference_subject(question) or REFERENCE_DRUG.search(text) or DOCUMENT.search(text)
                           or (section and section.topic) or topic_declaration(question)
-                          or (ingredient and ingredient.topic))
+                          or (ingredient and ingredient.topic) or ingredient_uses(question) or disease_comparison(question))
     reviewed_request = reference_request(question)
     guidance = care_guidance(question)
     if guidance and guidance.emergency:

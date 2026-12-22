@@ -510,133 +510,44 @@ def is_watermark_only(text):
 # ============================================================
 # PDF parser
 # ============================================================
-
 def parse_pdf(filepath):
-    """
-    Parse PDF theo hai nhánh.
-
-    NHÁNH 1
-    -------
-    PDF có text layer thực:
-
-        PyMuPDF
-            ↓
-        detect font
-            ↓
-        TCVN3 -> Unicode nếu cần
-            ↓
-        fix legacy artifact
-            ↓
-        remove watermark
-
-    NHÁNH 2
-    -------
-    PDF scan hoặc text layer chỉ có watermark:
-
-        render page
-            ↓
-        grayscale/autocontrast
-            ↓
-        Tesseract OCR vie+eng
-            ↓
-        fix artifact
-            ↓
-        remove watermark
-
-    Output:
-
-        [
-            {
-                "page_or_section": "trang 1",
-                "raw_text": "..."
-            }
-        ]
-    """
-
     doc = pymupdf.open(
         filepath
     )
-
     results = []
-
     try:
-
         for page_num, page in enumerate(
             doc,
             start=1
         ):
-
-            # --------------------------------------------------
-            # Lấy text layer thô
-            # --------------------------------------------------
-
             raw_text_layer = page.get_text(
                 "text"
             ).strip()
-
-            # --------------------------------------------------
-            # Có text layer thực
-            # --------------------------------------------------
-
-            if (
-                raw_text_layer
-                and not is_watermark_only(
-                    raw_text_layer
-                )
+            if (raw_text_layer and not is_watermark_only(raw_text_layer)
             ):
-
-                parsed_page = extract_pdf_page(
-                    page
-                )
-
+                parsed_page = extract_pdf_page(page)
                 if parsed_page.strip():
-
                     results.append({
                         "page_or_section":
                             f"trang {page_num}",
-
                         "raw_text":
                             parsed_page
                     })
-
-                    # Đã lấy được text hợp lệ,
-                    # không cần OCR trang này.
-                    continue
-
-            # --------------------------------------------------
-            # Không có text layer thực
-            # hoặc chỉ có watermark
-            # --------------------------------------------------
-
             print(
                 f"OCR: {filepath} "
                 f"- trang {page_num}"
             )
-
-            ocr_text = ocr_page(
-                page
-            )
-
+            ocr_text = ocr_page(page)
             if ocr_text.strip():
-
                 results.append({
                     "page_or_section":
                         f"trang {page_num}",
-
                     "raw_text":
                         ocr_text
                 })
-
     finally:
-
         doc.close()
-
     return results
-
-
-# ============================================================
-# HTML parser
-# ============================================================
 
 def parse_html(filepath):
     """

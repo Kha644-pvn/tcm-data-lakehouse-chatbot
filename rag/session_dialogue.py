@@ -10,13 +10,17 @@ from rag.answer_output_guard import fold
 from rag.conversation import (
     ClarifyIntent, ClarifyingQuestion, FACET_ONLY, GENERIC_CLARIFICATION, SOURCE_CLARIFICATION,
     REFERENCE, SOURCE_LABEL, SOURCE_LOCATION, SOURCE_REFERENCE, SearchQuestion, SourceReference, interpret_question,
+    unique_page_source,
 )
 from rag.config import history_size
 from rag.community_question import FORMULA_DETAILS, FORMULA_REFERENCE, LUNG_YIN, reference_request
 from rag.document_transcription import TOPIC, context_query, is_personal
+from rag.knowledge_lookup import relationship_request
 from rag.ollama_client import chat_for_session
+from rag.page_lookup import page_request
 from rag.section_question import (
-    BARE_TOPIC, MEDICATION_TOPIC, IngredientQuestion, TopicSelection, ingredient_question, section_question,
+    BARE_TOPIC, MEDICATION_TOPIC, IngredientQuestion, TopicSelection, disease_comparison, ingredient_question,
+    ingredient_uses, section_question,
     topic_declaration,
 )
 from rag.symptom_intake import IntakeReply, SymptomState, assess_symptoms, reference_scope
@@ -46,7 +50,7 @@ QueryText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=3
 class SourceChoice(BaseModel):
     model_config = ConfigDict(extra="forbid")
     turn: int = Field(ge=1, strict=True)
-    label: str = Field(pattern=r"^SOURCE-(?:[1-9]|10)$")
+    label: str = Field(pattern=r"^SOURCE-[1-9][0-9]{0,2}$")
 
 
 class SearchPlan(BaseModel):
@@ -95,7 +99,8 @@ class Dialogue:
 
     def respond(self, question, answer, **options):
         """Resolve, call the existing RAG pipeline and commit a completed turn."""
-        intake = assess_symptoms(question, self._symptoms)
+        relationship = relationship_request(question)
+        intake = assess_symptoms(question, self._symptoms, academic_relation=bool(relationship))
         document_ids = options.get("document_ids")
         if options.get("document_id"):
             document_id = options["document_id"]
@@ -111,7 +116,7 @@ class Dialogue:
         elif intake:
             interpretation, plan = intake, None
         else:
-            interpretation, plan = self._resolve(question, document_ids, active)
+            interpretation, plan = self._resolve(question, document_ids, active, relationship)
         result = answer(query_text=question, interpretation=interpretation, **options)
         is_intake = isinstance(interpretation, IntakeReply)
         if is_intake and result.get("answer_origin") == "symptom_reference":
@@ -161,7 +166,16 @@ class Dialogue:
             intent="search", action="new", topic=topic, conditions=[], query=question,
         )
 
-    def _resolve(self, question, document_ids, active):
+    def _resolve(self, question, document_ids, active, relationship):
+        prior_sources = self._turns[-1].sources if self._turns else ()
+        if page := page_request(question, source=unique_page_source(question, prior_sources)):
+            return page, None
+        if relationship:
+            return relationship, None
+        if comparison := disease_comparison(question):
+            return comparison, None
+        if uses := ingredient_uses(question):
+            return uses, None
         last = self._turns[-1] if self._turns else None
         previous_topic = active.topic if active else ""
         if active:

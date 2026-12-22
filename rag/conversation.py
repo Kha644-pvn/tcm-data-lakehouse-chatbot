@@ -16,12 +16,20 @@ SourceValue = Annotated[str, StringConstraints(strip_whitespace=True, min_length
 
 
 class SourceReference(BaseModel):
-    source_label: str = Field(pattern=r"^SOURCE-(?:[1-9]|10)$")
+    source_label: str = Field(pattern=r"^SOURCE-[1-9][0-9]{0,2}$")
     document_id: SourceValue
     version: SourceValue
     manifest_id: SourceValue
     passage_id: SourceValue
     page_or_section: SourceValue
+
+
+def unique_page_source(question, sources):
+    labels = {f"SOURCE-{int(label)}" for label in SOURCE_LABEL.findall(question)}
+    matches = [
+        source for source in sources if not labels or source.source_label in labels
+    ]
+    return matches[0] if len(matches) == 1 and len(labels) <= 1 else None
 
 
 class HistoryMessage(BaseModel):

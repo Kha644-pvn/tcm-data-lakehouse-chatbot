@@ -339,7 +339,7 @@ def subject_candidates(subject, *, previous_topic="", document_ids=None):
     return tuple(preferred or [heading for heading, _ in relative.values()])
 
 
-def answer_facet(request, *, method, document_ids, document_id, version, manifest_id, passage_id, top_k):
+def answer_facet(request, *, method, document_ids, document_id, version, manifest_id, passage_id, top_k, include_facts=False):
     text = fold(request.query)
     documents = {item.upper() for item in DOC_ID.findall(text)}
     pages = {int(item) for item in QUERY_PAGE.findall(text)}
@@ -406,6 +406,8 @@ def answer_facet(request, *, method, document_ids, document_id, version, manifes
         current = registered_editions({edition for edition, _ in grouped}, version)
     except (OSError, RuntimeError, ValueError, psycopg.Error):
         logger.exception("Unable to verify textbook sections")
+        if include_facts:
+            raise
         return unavailable if require_section else None
     candidates = [
         (edition, facets) for (edition, disease), facets in grouped.items()
@@ -421,6 +423,7 @@ def answer_facet(request, *, method, document_ids, document_id, version, manifes
     edition, facets = max(candidates, key=lambda item: (item[0].document_id == "SRC-05", len(item[1])))
     sources = {}
     facts = []
+    excerpts = []
     seen = set()
     last_path = ()
     for facet in facets:
@@ -448,6 +451,8 @@ def answer_facet(request, *, method, document_ids, document_id, version, manifes
         elif not symptom_lookup and facet.patterns:
             value = "- " + value
         facts.append(f"{value} [{sources[facet.page]['source_label']}]")
+        if include_facts:
+            excerpts.append((value, facet.patterns, sources[facet.page]))
     if not facts:
         return unavailable
     if request.kind == "classification":
@@ -464,10 +469,11 @@ def answer_facet(request, *, method, document_ids, document_id, version, manifes
         "sources": list(sources.values()), "citations": [source["source_label"] for source in sources.values()],
         "result_count": len(sources), "citation_validation": "silver_chapter_section_matched",
         "generation_attempts": 0, "quality": {"passed": True, "ready_for_llm": False, "issues": []},
+        **({"facet_facts": excerpts} if include_facts else {}),
     }
 
 
-def _select(entries, query, facets=()):
+def _select(entries, query, facets=(), *, across_patterns=False):
     """Prefer exact disease aliases, then explicitly requested nested patterns."""
     matches = []
     for entry in entries:
@@ -511,7 +517,7 @@ def _select(entries, query, facets=()):
         _path_key(section.disease, section.patterns): section.patterns
         for _, section, _, _ in matches if section.patterns
     }
-    if len(branches) > 1:
+    if len(branches) > 1 and not across_patterns:
         paths_per_leaf = Counter(path[-1] for path in branches)
         return [], tuple(
             (" → ".join(labels) if paths_per_leaf[path[-1]] > 1 else labels[-1]).capitalize()
@@ -542,17 +548,18 @@ def _section_amounts(edition, group):
     return result
 
 
+def _ingredient_keys(name):
+    base = identity(re.sub(r"\([^()]*\)", "", name))
+    short = re.sub(r"^(?:la|cu|hat|vo|qua|re|day) ", "", base)
+    return {identity(name), base, short} - {""}
+
+
 def ingredient_membership(ingredient, names, labels, *, complete=False):
     key = identity(ingredient)
-    matches = []
-    for name in names:
-        base = identity(re.sub(r"\([^()]*\)", "", name))
-        short = re.sub(r"^(?:la|cu|hat|vo|qua|re|day) ", "", base)
-        if key in {identity(name), base, short}:
-            matches.append(name)
+    matches = [name for name in names if key in _ingredient_keys(name)]
     evidence = " ".join(f"[{label}]" for label in labels)
     if matches:
-        verdict, match = f"**Có.** Mục thuốc được dẫn ghi **{matches[0]}**.", "present"
+        verdict, match = f"**Có trong bài thuốc được dẫn.** Thành phần ghi **{matches[0]}**.", "present"
     elif complete:
         verdict, match = f"**Không có.** Mục thuốc được dẫn không liệt kê **{ingredient}**.", "absent"
     else:
@@ -560,55 +567,141 @@ def ingredient_membership(ingredient, names, labels, *, complete=False):
     return f"{verdict} {evidence}\n\nHãy hỏi bác sĩ hoặc dược sĩ trước khi dùng hay thêm một vị thuốc.", match
 
 
+def answer_ingredient_uses(request, *, method, document_ids, document_id, version, manifest_id, passage_id):
+    text = fold(request.query)
+    requested_docs = {item.upper() for item in DOC_ID.findall(text)}
+    requested_pages = {int(item) for item in QUERY_PAGE.findall(text)}
+    versions = set(QUERY_VERSION.findall(text))
+    unavailable = {"status": "insufficient_context", "answer": (
+        f"Chưa tìm thấy mục thuốc có **{request.ingredient}** trong các thành phần trích được "
+        "từ phạm vi tài liệu đã chọn."
+    )}
+    if len(versions) > 1 or (version and versions - {version}) or re.search(r"\btrang in \d+", text):
+        return {"status": "insufficient_context", "answer": "Hãy kiểm tra lại phiên bản và số trang PDF cần tra."}
+    version = version or next(iter(versions), None)
+    key = identity(request.ingredient)
+    try:
+        index = load_index()
+        matches = []
+        for edition, section, rows, formula in index.entries:
+            if ((method == "hybrid" and edition.document_id not in REAL_DOCS)
+                    or (document_ids is not None and edition.document_id not in document_ids)
+                    or (requested_docs and edition.document_id not in requested_docs)
+                    or (document_id and edition.document_id != document_id)
+                    or (version and edition.version != version)
+                    or (manifest_id and edition.manifest_id != manifest_id)):
+                continue
+            hits = [(name, page) for name, _, _, page in rows
+                    if key in _ingredient_keys(name)
+                    and (not requested_pages or page in requested_pages)
+                    and (not passage_id or index.passages[edition, page].casefold() == passage_id.casefold())]
+            if hits:
+                matches.append((edition, section, formula, hits))
+        current = registered_editions({edition for edition, _, _, _ in matches}, version)
+    except (OSError, RuntimeError, ValueError, psycopg.Error):
+        logger.exception("Unable to search ingredients in verified treatment sections")
+        return {"status": "insufficient_context", "answer": "Chưa đọc được các mục thuốc đã đăng ký để đối chiếu."}
+
+    groups = {}
+    sources = {}
+    count = 0
+    for edition, section, formula, hits in sorted(matches, key=lambda item: (
+            identity(item[1].disease), item[0].document_id, item[1].heading_page)):
+        if edition not in current:
+            continue
+        names = ", ".join(dict.fromkeys(name for name, _ in hits))
+        pages = dict.fromkeys(page for _, page in hits)
+        if not requested_pages and not passage_id:
+            pages.setdefault(section.heading_page)
+        labels = []
+        for page in sorted(pages):
+            if (edition, page) not in sources:
+                sources[edition, page] = _source_metadata(edition, page, index.passages[edition, page], len(sources) + 1)
+            labels.append(f"[{sources[edition, page]['source_label']}]")
+        title = restore_facet_text(edition.document_id, edition.version, section.heading_page,
+                                   index.passages[edition, section.heading_page], section.disease.capitalize())
+        description = " → ".join((*section.patterns, formula or "Mục Thuốc"))
+        disease_key = identity(re.sub(r"\([^()]*\)", "", title))
+        _, items = groups.setdefault(disease_key, (title, []))
+        items.append(f"- **{description}** · Vị ghi trong tài liệu: {names} {' '.join(labels)}")
+        count += 1
+    if not count:
+        return unavailable
+    sections = ["\n".join([f"### {title}", "", *items]) for title, items in groups.values()]
+    answer = "\n\n".join([
+        f"Tìm thấy **{count} mục thuốc** ghi **{request.ingredient}**, thuộc **{len(groups)} bệnh hoặc chứng** "
+        "trong phần tài liệu trích xuất được. Đây là các bài thuốc có chứa vị được hỏi.",
+        *sections,
+        "Danh sách phản ánh thành phần các bài thuốc trong tài liệu. Hiệu quả và cách dùng riêng từng vị cần được đánh giá chuyên môn.",
+    ])
+    return {
+        "status": "answered", "answer": answer, "answer_origin": "ingredient_uses", "formula_count": count,
+        "sources": list(sources.values()), "citations": [item["source_label"] for item in sources.values()],
+        "result_count": len(sources), "citation_validation": "silver_medication_section_matched",
+        "generation_attempts": 0, "quality": {"passed": True, "ready_for_llm": False, "issues": []},
+    }
+
+
 def _render(entries, passages, limit_page, passage_id, *, ingredient=None):
+    def in_scope(edition, page):
+        return (limit_page is None or page == limit_page) and (not passage_id or passages[edition, page] == passage_id)
+
+    if ingredient:
+        key = identity(ingredient)
+        matching = [
+            entry for entry in entries
+            if any(key in _ingredient_keys(name) and in_scope(entry[0], page) for name, _, _, page in entry[2])
+        ]
+        entries = matching or entries
     grouped = defaultdict(list)
     for entry in entries:
         grouped[entry[0], entry[1].disease, entry[1].patterns].append(entry)
-    best = max(grouped.values(), key=lambda group: (
+    ordered = sorted(grouped.values(), key=lambda group: (
         group[0][0].document_id in {"SRC-08", "SRC-09"},
         sum(len(entry[2]) for entry in group),
-    ))
-    edition, first, _, _ = best[0]
+    ), reverse=True)
     sources = {}
-    amounts = {} if ingredient else _section_amounts(edition, best)
-    only_names = False
     names = []
 
-    def in_scope(page):
-        return (limit_page is None or page == limit_page) and (not passage_id or passages[edition, page] == passage_id)
-
-    def cite(page):
-        if page not in sources:
+    def cite(edition, page):
+        if (edition, page) not in sources:
             rank = len(sources) + 1
-            sources[page] = _source_metadata(edition, page, passages[edition, page], rank)
-        return f"[{sources[page]['source_label']}]"
+            sources[edition, page] = _source_metadata(edition, page, passages[edition, page], rank)
+        return f"[{sources[edition, page]['source_label']}]"
 
-    text = []
-    for _, section, rows, formula in best[:5]:
-        visible_rows = [row for row in rows if in_scope(row[3])]
-        if not visible_rows and not (formula and in_scope(section.heading_page)):
+    blocks = []
+    for group in ordered if ingredient else ordered[:1]:
+        edition, first, _, _ = group[0]
+        amounts = {} if ingredient else _section_amounts(edition, group)
+        only_names = False
+        rows_text = []
+        for _, section, rows, formula in group if ingredient else group[:5]:
+            visible_rows = [row for row in rows if in_scope(edition, row[3])]
+            if not visible_rows and not (formula and in_scope(edition, section.heading_page)):
+                continue
+            if formula and in_scope(edition, section.heading_page):
+                rows_text += [f"**{formula}** {cite(edition, section.heading_page)}", ""]
+            for name, amount, unit, page in visible_rows:
+                names.append(name)
+                key = (section.heading_page, identity(section.formula), page, identity(name))
+                verified = amounts.get(key) == {_amount_key(amount, unit)}
+                only_names = only_names or not verified
+                value = f"{name} — {amount} {unit}" if verified else name
+                rows_text.append(f"- {value} {cite(edition, page)}")
+            rows_text.append("")
+        if not rows_text:
             continue
-        if formula and in_scope(section.heading_page):
-            text += [f"**{formula}** {cite(section.heading_page)}", ""]
-        for name, amount, unit, page in visible_rows:
-            names.append(name)
-            key = (section.heading_page, identity(section.formula), page, identity(name))
-            verified = amounts.get(key) == {_amount_key(amount, unit)}
-            if not verified:
-                only_names = True
-            value = f"{name} — {amount} {unit}" if verified else name
-            text.append(f"- {value} {cite(page)}")
-        text.append("")
+        title = " → ".join((first.disease.capitalize(), *first.patterns))
+        title = restore_facet_text(edition.document_id, edition.version, first.heading_page,
+                                   passages[edition, first.heading_page], title)
+        if only_names and not ingredient:
+            rows_text.append("Các vị thiếu định lượng cần được đối chiếu với PDF gốc.")
+        if len(group) > 5 and not ingredient:
+            rows_text.append("Xem mục Điều trị trong tài liệu để tra các phương còn lại.")
+        blocks.append("\n".join([f"**{title} → Điều trị → Thuốc**", "", *rows_text]).strip())
     if not sources:
         return {"status": "insufficient_context", "answer": UNAVAILABLE}
-    title = " → ".join((first.disease.capitalize(), *first.patterns))
-    title = restore_facet_text(edition.document_id, edition.version, first.heading_page,
-                               passages[edition, first.heading_page], title)
-    if only_names and not ingredient:
-        text.append("Các vị thiếu định lượng cần được đối chiếu với PDF gốc.")
-    if len(best) > 5:
-        text.append("Xem mục Điều trị trong tài liệu để tra các phương còn lại.")
-    answer = "\n".join([f"**{title} → Điều trị → Thuốc**", "", *text]).strip()
+    answer = "\n\n".join(blocks)
     membership = {}
     if ingredient:
         if not names:
@@ -656,7 +749,10 @@ def answer_medication(query, *, original_query, method, document_ids, document_i
         # The matcher sees bare disease/thể text, not source names or page qualifiers.
         lookup = identity(QUERY_PAGE.sub("", QUERY_VERSION.sub("", DOC_ID.sub("", fold(query)))))
         current = registered_editions({entry[0] for entry in scoped}, version)
-        entries, choices = _select([entry for entry in scoped if entry[0] in current], lookup, index.facets)
+        entries, choices = _select(
+            [entry for entry in scoped if entry[0] in current], lookup, index.facets,
+            across_patterns=bool(ingredient),
+        )
     except (OSError, ValueError, RuntimeError, psycopg.Error):
         logger.exception("Unable to read the treatment sections or verify their editions")
         return {"status": "insufficient_context", "answer": UNAVAILABLE}

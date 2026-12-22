@@ -21,12 +21,20 @@ def build_context(
     method="dense",
     evidence_terms: tuple[str, ...] = (),
 ):
-    """
-    Retrieval
-    -> structured context
-    -> ready for LLM handoff.
-    """
+    """Retrieve evidence and assign labels for answer generation."""
+    results = retrieve_context_hits(
+        query_text, top_k, method=method, document_id=document_id,
+        document_ids=document_ids, version=version, manifest_id=manifest_id,
+        passage_id=passage_id, evidence_terms=evidence_terms,
+    )
+    return pack_context(query_text, method, results)
 
+
+def retrieve_context_hits(
+    query_text: str, top_k: int, *, method: str, document_id=None,
+    document_ids=None, version=None, manifest_id=None, passage_id=None,
+    evidence_terms: tuple[str, ...] = (),
+):
     results = search_chunks(
         method=method,
         query_text=query_text,
@@ -49,7 +57,7 @@ def build_context(
         # Keep the retriever order for equal coverage, including when OCR hid the terms.
         results = sorted(results, key=evidence_match, reverse=True)[:top_k]
         results = [{**result, "rank": rank} for rank, result in enumerate(results, 1)]
-    return pack_context(query_text, method, results)
+    return results
 
 
 def pack_context(query_text: str, method: str, results: list[dict]) -> dict:
@@ -84,6 +92,18 @@ def pack_context(query_text: str, method: str, results: list[dict]) -> dict:
         source_label = (
             f"SOURCE-{index}"
         )
+
+        if result.get("source_kind") == "web":
+            context_blocks.append(
+                f"[{source_label}]\nPublication: {result['title']} (PMID {result['pmid']})\n"
+                f"Source type: Web abstract\nContent:\n{result['chunk_text']}"
+            )
+            sources.append({
+                **{key: result[key] for key in ("source_kind", "chunk_id", "rank", "score", "score_type",
+                                                "pmid", "title", "year", "url")},
+                "source_label": source_label,
+            })
+            continue
 
         block = (
             f"[{source_label}]\n"

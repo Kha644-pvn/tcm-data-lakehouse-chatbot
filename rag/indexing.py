@@ -61,60 +61,29 @@ def build_point_id(
 def build_qdrant_points(
     chunks: list,
 ):
-    """
-    Chunk
-    → embedding
-    → Qdrant PointStruct.
-    """
-
     if not chunks:
         return []
-
     texts = [
         chunk["chunk_text"]
         for chunk in chunks
     ]
-
     vectors = embed_passages(
         texts
     )
-
     if len(vectors) != len(chunks):
-
         raise RuntimeError(
             "Số vector không khớp "
             "số chunk."
         )
-
     points = []
-
     for chunk, vector in zip(
         chunks,
         vectors,
     ):
-
-        payload = (
-            build_qdrant_payload(
-                chunk
-            )
-        )
-
-        point_id = build_point_id(
-            chunk["chunk_id"]
-        )
-
-        point = PointStruct(
-            id=point_id,
-
-            vector=vector.tolist(),
-
-            payload=payload,
-        )
-
-        points.append(
-            point
-        )
-
+        payload = (build_qdrant_payload(chunk))
+        point_id = build_point_id(chunk["chunk_id"])
+        point = PointStruct(id=point_id,vector=vector.tolist(),payload=payload,)
+        points.append(point)
     return points
 
 

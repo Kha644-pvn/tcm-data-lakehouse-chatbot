@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from api.routers.rag_answer import router as rag_answer_router
 from api.routers import (
+    agentic_rag,
     documents,
     processing,
     sources,
@@ -30,3 +31,4 @@ app.include_router(handoff.router)
 app.include_router(rag_status.router)
 app.include_router(rag_search.router)
 app.include_router(rag_answer_router)
+app.include_router(agentic_rag.router)

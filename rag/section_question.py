@@ -64,11 +64,44 @@ INGREDIENT_FORMULA = re.compile(
     r"^(?:trong )?bai thuoc(?: (?:dieu tri|cua))?(?: (?P<topic>.+?))? "
     r"(?:co(?: chua)?|chua) (?P<ingredient>[\w -]+?) khong$"
 )
+INGREDIENT_FOR_DISEASE = re.compile(
+    r"^(?:(?:vi thuoc|duoc lieu|dung) )?(?P<ingredient>.+?) (?:co (?:the )?)?"
+    r"(?:(?:duoc )?dung (?:de )?)?(?:chua|tri|dieu tri)"
+    r"(?: (?:duoc )?(?P<topic>[^,.?!;]+?))?(?: duoc)? (?:hay )?khong$"
+)
+INGREDIENT_SCOPE = re.compile(
+    r" (?:theo|trong|o|tu) (?:tai lieu|sach|giao trinh|src-\d+|trang(?: pdf| in)? \d+)\b.*?"
+    r"(?= (?:hay )?khong$|$)"
+)
 INGREDIENT_NAME = re.compile(r"^[^\W\d_]+(?:[- ][^\W\d_]+){0,5}$")
+INGREDIENT_USES = re.compile(
+    r"^(?:(?:cho (?:toi|minh) hoi|xin hoi|vi thuoc|duoc lieu) )?"
+    r"(?P<ingredient>[^\W\d_]+(?:[- ][^\W\d_]+){0,11}?) (?:co (?:the )?)?"
+    r"(?:(?:duoc )?dung (?:de )?(?:(?:chua|tri|dieu tri|ho tro|cho) )?|(?:chua|tri|dieu tri|ho tro) (?:duoc )?)"
+    r"(?:nhung |cac )?(?:benh|chung|the benh) (?:gi|nao)"
+    r"(?: (?:theo|trong|o) (?:tai lieu|sach|giao trinh|src-\d+|trang \d+).*)?$"
+)
+FORMULAS_WITH_INGREDIENT = re.compile(
+    r"^(?:liet ke |tim |tat ca )*(?:nhung |cac )?bai thuoc (?:nao )?(?:co(?: chua)?|chua) "
+    r"(?P<ingredient>[^\W\d_]+(?:[- ][^\W\d_]+){0,11}?)(?: nao)?$"
+)
 PERSONAL_INGREDIENT_TOPIC = re.compile(
-    r"\b(?:toi|minh|em|tui|tao|be|tre em|ba bau|me bau|phu nu mang thai|nguoi benh)\b"
+    r"\b(?:toi|minh|em|tui|tao|be|tre em|ba bau|me bau|phu nu mang thai|nguoi benh|cho con)\b"
 )
 BARE_TOPIC = re.compile(r"^(?:(?:the |vay )?con )?(?P<topic>[^\W\d_]+(?:[ -][^\W\d_]+){0,9})$")
+COMPARE_TAIL = r"(?:nhau)?(?:\s*(?:o (?:diem|cho) nao|nhu the nao|the nao|ra sao|(?:nhung )?diem gi|gi))?"
+PAIR_COMPARISON = re.compile(
+    rf"^(?P<left>.+?) (?:va|voi|so voi|vs) (?P<right>.+?) "
+    rf"(?:co (?:diem nao|gi) )?(?P<mode>giong|khac)(?: {COMPARE_TAIL})?$"
+)
+DIRECT_COMPARISON = re.compile(
+    rf"^(?P<left>.+?) (?P<mode>giong|khac)(?: voi)? (?P<right>.+?)(?: (?:o (?:diem|cho) nao|nhu the nao|ra sao))?$"
+)
+COMPARE_LEAD = re.compile(r"^(?:so sanh|phan biet) (?:giua )?(?P<left>.+?) (?:va|voi|vs) (?P<right>.+)$")
+COMPARE_PREFIX = re.compile(
+    r"^(?:(?:nhung|cac) )?(?:diem|su) (?P<mode>giong|khac)(?: nhau| biet)? "
+    r"(?:giua|cua) (?P<left>.+?) (?:va|voi|vs) (?P<right>.+?)(?: (?:la gi|nhu the nao))?$"
+)
 
 
 @dataclass(frozen=True)
@@ -96,6 +129,55 @@ class IngredientQuestion:
         return f"Thuốc điều trị {self.topic}"
 
 
+@dataclass(frozen=True)
+class IngredientUses:
+    query: str
+    ingredient: str
+
+
+@dataclass(frozen=True)
+class DiseaseComparison:
+    query: str
+    subjects: tuple[str, str]
+    similar: bool
+
+
+def disease_comparison(question):
+    original = " ".join(unicodedata.normalize("NFC", question).split()).rstrip(" ?!.")
+    text = fold(original)
+    if PERSONAL.search(text) or SOURCE_LABEL.search(text):
+        return None
+    for qualifier in (DOC_ID, QUERY_PAGE, QUERY_VERSION):
+        text = qualifier.sub(lambda match: " " * len(match[0]), text)
+    text = BOOK_SUFFIX.sub("", text.rstrip(" ,:"))
+    start = LEAD.match(text).end() if LEAD.match(text) else 0
+    clause = text[start:]
+    match = (COMPARE_PREFIX.fullmatch(clause) or PAIR_COMPARISON.fullmatch(clause)
+             or COMPARE_LEAD.fullmatch(clause) or DIRECT_COMPARISON.fullmatch(clause))
+    if not match:
+        return None
+    names = []
+    for field in ("left", "right"):
+        begin, end = match.span(field)
+        raw = original[start + begin:start + end] if len(fold(original)) == len(original) else match[field]
+        name = re.sub(r"^(?:bệnh|benh) ", "", raw.strip(), flags=re.I).strip(" “”\"")
+        if not 2 <= len(name) <= 100 or re.search(r"[,.?!;]", name):
+            return None
+        names.append(name)
+    return DiseaseComparison(question, (names[0], names[1]), match.groupdict().get("mode") == "giong")
+
+
+def ingredient_uses(question):
+    original = " ".join(unicodedata.normalize("NFC", question).split()).rstrip(" ?!.")
+    text = fold(original)
+    match = INGREDIENT_USES.fullmatch(text) or FORMULAS_WITH_INGREDIENT.fullmatch(text)
+    if (not match or SOURCE_LABEL.search(text) or PERSONAL_INGREDIENT_TOPIC.search(match["ingredient"])
+            or match["ingredient"].endswith(" khong")):
+        return None
+    name = original[slice(*match.span("ingredient"))] if len(original) == len(text) else match["ingredient"]
+    return IngredientUses(question, name)
+
+
 def topic_declaration(question):
     original = " ".join(question.split()).rstrip(" .!")
     match = TOPIC_LEAD.match(fold(original))
@@ -112,19 +194,25 @@ def ingredient_question(question):
     text = fold(original)
     if SOURCE_LABEL.search(text):
         return None
-    match = INGREDIENT_USE.fullmatch(text) or INGREDIENT_FORMULA.fullmatch(text)
+    start = LEAD.match(text).end() if LEAD.match(text) else 0
+    clause = INGREDIENT_SCOPE.sub("", text[start:])
+    match = (INGREDIENT_USE.fullmatch(clause) or INGREDIENT_FORMULA.fullmatch(clause)
+             or INGREDIENT_FOR_DISEASE.fullmatch(clause))
     if (not match or not INGREDIENT_NAME.fullmatch(match["ingredient"])
-            or match["ingredient"] in {"thuoc", "bai thuoc", "vi thuoc", "gi"}):
+            or match["ingredient"] in {"thuoc", "bai thuoc", "vi thuoc", "gi"}
+            or PERSONAL_INGREDIENT_TOPIC.search(match["ingredient"])):
         return None
-    name = original[slice(*match.span("ingredient"))] if len(original) == len(text) else match["ingredient"]
+    begin, end = match.span("ingredient")
+    name = original[start + begin:start + end] if len(original) == len(text) else match["ingredient"]
     topic = match["topic"] or ""
     if topic in {"do", "nay", "vua nhac", "the do", "the nay", "benh do", "benh nay"}:
         topic = ""
     elif topic:
         if len(topic.split()) > 16 or re.search(r"[;?!,.]", topic) or PERSONAL_INGREDIENT_TOPIC.search(topic):
             return None
-        topic = original[slice(*match.span("topic"))] if len(original) == len(text) else topic
-        topic = re.sub(r"^(?:thể |the )", "", topic, flags=re.I)
+        begin, end = match.span("topic")
+        topic = original[start + begin:start + end] if len(original) == len(text) else topic
+        topic = re.sub(r"^(?:thể|the|bệnh|benh) ", "", topic, flags=re.I)
     return IngredientQuestion(topic, name)
 
 

@@ -5,6 +5,9 @@ Chạy: python -m streamlit run chatbot/app.py
 from __future__ import annotations
 
 import json
+import os
+from concurrent.futures import ThreadPoolExecutor
+from time import perf_counter
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
@@ -15,7 +18,7 @@ from api.services.manifest_service import baseline_source_ids
 from rag.answer_view import to_display_markdown
 
 
-st.set_page_config(page_title="Tra cứu Y học cổ truyền", page_icon="🌿", layout="centered")
+st.set_page_config(page_title="Tra cứu Y học cổ truyền", page_icon="🌿", layout="wide")
 
 # ---------------------------------------------------------------------------
 # Giao diện "Thư viện dược điển": ngọc bích + mực + đồng thau, dấu son
@@ -249,7 +252,7 @@ HERO_ART = (
     '</g></svg>'
 )
 
-st.markdown(
+RAG_HERO = (
     '<div class="hero"><div class="hero-text">'
     '<div class="hero-mark"><div class="hero-seal">醫</div>'
     '<div class="hero-sub-title">Thư viện dược điển số</div></div>'
@@ -259,8 +262,7 @@ st.markdown(
     '<div class="chips"><span class="chip">Dẫn nguồn từng câu</span>'
     '<span class="chip">Truy vết đến trang PDF</span>'
     '<span class="chip">Không thay thế tư vấn y tế</span></div></div>'
-    f'<div class="hero-art">{HERO_ART}</div></div>',
-    unsafe_allow_html=True,
+    f'<div class="hero-art">{HERO_ART}</div></div>'
 )
 
 with st.sidebar:
@@ -269,8 +271,9 @@ with st.sidebar:
         '<div><b>Y học cổ truyền</b><small>Data Lakehouse + RAG</small></div></div>',
         unsafe_allow_html=True,
     )
+    mode = st.radio("Chế độ hỏi đáp", ["RAG", "Agentic RAG", "So sánh"])
     st.subheader("Cấu hình")
-    base_url = st.text_input("FastAPI URL", value="http://127.0.0.1:8000")
+    base_url = st.text_input("FastAPI URL", value=os.getenv("YHCT_CHATBOT_API_URL", "http://127.0.0.1:8000"))
     method = st.selectbox("Phương pháp tìm kiếm", ["hybrid", "dense"], index=0)
     top_k = st.slider("Số đoạn context", min_value=1, max_value=10, value=5)
     available_documents = baseline_source_ids()
@@ -280,6 +283,9 @@ with st.sidebar:
     )
     clear_history = st.button("Xóa lịch sử hội thoại", use_container_width=True)
     st.caption("Hiển thị tên tài liệu và trang PDF; không công bố toàn văn nguồn đang chờ rà soát bản quyền.")
+
+if mode == "RAG":
+    st.markdown(RAG_HERO, unsafe_allow_html=True)
 
 
 # Ngũ hành ↔ ngũ tạng: mỗi thẻ là một lối vào tra cứu
@@ -345,10 +351,20 @@ def show_assistant(response: dict):
         if not citations or not sources:
             st.warning("API báo answered nhưng thiếu trích dẫn; cần xem lại câu trả lời.")
         else:
-            if response.get("answer_origin") == "pdf_transcription":
+            if response.get("answer_origin") == "gold_relationship":
+                st.caption("Quan hệ đã duyệt trong Gold PostgreSQL. Mở nguồn để xem đoạn bằng chứng.")
+            elif response.get("answer_origin") == "silver_relationship":
+                st.caption("Đối chiếu các mục trong văn bản Silver.")
+            elif response.get("answer_origin") == "exact_pdf_page":
+                st.caption("Văn bản trích trực tiếp từ đúng trang PDF đã kiểm tra phiên bản.")
+            elif response.get("answer_origin") == "silver_page":
+                st.caption("Văn bản Silver của trang đã chọn. Mở PDF để đối chiếu bố cục và nội dung.")
+            elif response.get("answer_origin") == "pdf_transcription":
                 st.caption("Định lượng được chép từ PDF để tra cứu học thuật. Không dùng làm đơn thuốc cá nhân.")
             elif response.get("answer_origin") == "treatment_section":
                 st.caption("Các mục thuốc được trích từ tài liệu theo bệnh và thể bệnh. Mở nguồn để đối chiếu toàn bộ mục điều trị.")
+            elif response.get("answer_origin") == "ingredient_uses":
+                st.caption("Kết quả tra cứu theo thành phần trong các mục thuốc đã trích xuất.")
             elif response.get("answer_origin") == "symptom_reference":
                 st.caption("Đối chiếu với giáo trình YHCT. Việc xác định thể bệnh cần thăm khám.")
             elif response.get("answer_origin") == "reviewed_chapter":
@@ -359,6 +375,11 @@ def show_assistant(response: dict):
                 st.caption("Nguồn đã được API gắn nhãn; chưa xác minh tự động tính đúng y khoa.")
             with st.expander(f"📜 Nguồn trích dẫn ({len(sources)})", expanded=True):
                 for src in sources:
+                    if src.get("source_kind") == "web":
+                        st.text(f"[{src['source_label']}] · PubMed · {src['title']}")
+                        st.caption(f"Tóm tắt bài báo · PMID {src['pmid']} · {src.get('year') or 'Chưa rõ năm'}")
+                        st.link_button("Mở bản ghi PubMed", src["url"])
+                        continue
                     st.markdown(
                         f"**{src.get('source_label', '?')}** — "
                         f"{src.get('document_id', '?')}, "
@@ -387,12 +408,155 @@ def show_assistant(response: dict):
     if topic:
         st.caption(f"Chủ đề đang tra cứu: {topic}")
     origin = response.get("answer_origin")
-    generator = {"pdf_transcription": "Bản chép PDF", "treatment_section": "Mục thuốc trong tài liệu",
-                 "reviewed_chapter": "Mục giáo trình đã đối chiếu", "chapter_section": "Mục trong tài liệu"}.get(
+    generator = {"gold_relationship": "Quan hệ trong Gold", "silver_relationship": "Đối chiếu Silver",
+                 "exact_pdf_page": "Trang PDF", "silver_page": "Trang trong Silver",
+                 "pdf_transcription": "Bản chép PDF", "treatment_section": "Mục thuốc trong tài liệu",
+                 "reviewed_chapter": "Mục giáo trình đã đối chiếu", "chapter_section": "Mục trong tài liệu",
+                 "ingredient_uses": "Tra cứu bài thuốc theo thành phần"}.get(
         origin, response.get("model") or "—"
     )
     if origin not in {"symptom_intake", "symptom_reference"}:
         st.caption(f"Phương pháp: {response.get('method', '?')} | Nguồn trả lời: {generator} | Trạng thái: {status}")
+
+
+SYSTEM_PATHS = {"RAG": "/rag", "Agentic RAG": "/agentic-rag"}
+STOP_REASONS = {
+    "shared_route": "Dùng nhánh tra cứu chuyên biệt hoặc hỏi làm rõ.",
+    "fixed_passage": "Dừng ở đoạn đã được chỉ định.",
+    "agent_stopped": "Agent quyết định dừng tìm kiếm.",
+    "search_limit": "Đã dùng hết ba lượt tìm kiếm.",
+    "repeated_query": "Dừng vì truy vấn đề xuất trùng với lượt trước.",
+    "invalid_decision": "Dùng kết quả hiện có vì quyết định tìm tiếp sai định dạng.",
+    "planner_unavailable": "Dùng kết quả hiện có vì bộ lập kế hoạch không phản hồi.",
+}
+GRADE_LABELS = {0: "Lạc đề", 1: "Bổ trợ", 2: "Bằng chứng trực tiếp"}
+WEB_STATUS = {
+    "disabled": "Tìm web đang tắt.",
+    "scoped": "Phạm vi câu hỏi giới hạn ở nguồn nội bộ.",
+    "not_needed": "Đủ bằng chứng nội bộ.",
+    "no_query": "Agent chưa xác định được từ khóa học thuật để tìm web.",
+    "unavailable": "Europe PMC chưa phản hồi.",
+    "no_results": "Europe PMC chưa trả về bài phù hợp truy vấn.",
+    "grading_failed": "Chưa hoàn tất đánh giá bằng chứng.",
+    "no_relevant_results": "Các bài tìm được chưa có bằng chứng trực tiếp.",
+    "accepted": "Đã bổ sung tóm tắt bài báo có bằng chứng trực tiếp.",
+}
+
+
+def run_system(system: str, token: str | None, payload: dict, web_fallback: bool) -> tuple[str | None, dict]:
+    """Issue HTTP calls without accessing Streamlit state from the worker."""
+    path = SYSTEM_PATHS[system]
+    started = perf_counter()
+    try:
+        if not token:
+            session = request_api(f"{path}/sessions")
+            token = session.get("session_id") if isinstance(session, dict) else None
+            if not isinstance(token, str) or not token:
+                raise ValueError("missing session token")
+        body = {**payload, "session_id": token}
+        if system == "Agentic RAG":
+            body["web_fallback"] = web_fallback
+        answer = request_api(f"{path}/answer", body=body, timeout=1050 if system == "Agentic RAG" else 780)
+        if not isinstance(answer, dict) or "status" not in answer:
+            raise ValueError("missing answer status")
+        outcome = {"response": answer}
+    except TimeoutError:
+        outcome = {"error": "Đã hết thời gian chờ FastAPI phản hồi."}
+    except ValueError:
+        outcome = {"error": "FastAPI trả dữ liệu sai định dạng."}
+    except RuntimeError as error:
+        outcome = {"error": str(error)}
+    return token, {**outcome, "seconds": perf_counter() - started}
+
+
+def show_outcomes(outcomes: dict):
+    panels = st.columns(2) if len(outcomes) == 2 else [st.container()]
+    for panel, (system, outcome) in zip(panels, outcomes.items()):
+        with panel:
+            st.subheader(system)
+            if "error" in outcome:
+                st.error(outcome["error"])
+                continue
+            answer = outcome["response"]
+            show_assistant(answer)
+            st.caption(f"Thời gian phản hồi {outcome['seconds']:.2f} giây · "
+                       f"{answer.get('result_count', 0)} đoạn ngữ cảnh · "
+                       f"{len(answer.get('citations') or [])} trích dẫn")
+            if trace := answer.get("agentic_trace"):
+                with st.expander(f"Lượt tìm kiếm của Agent ({len(trace['searches'])})"):
+                    for step in trace["searches"]:
+                        st.text(step["query"])
+                        st.caption(f"{step['result_count']} đoạn · {step['elapsed_ms']} ms")
+                        for entry in step.get("grades", []):
+                            st.text(f"{GRADE_LABELS[entry['grade']]} · {entry['label']} · {entry['chunk_id']}")
+                    st.caption(STOP_REASONS[trace["stop_reason"]])
+                    if web := trace.get("web_fallback"):
+                        st.markdown("**Tìm web dự phòng**")
+                        st.caption(WEB_STATUS[web["status"]])
+                        if web.get("query"):
+                            st.text(f"Europe PMC · {web['query']} · {web.get('result_count', 0)} bài")
+                        for entry in web.get("grades", []):
+                            st.text(f"{GRADE_LABELS[entry['grade']]} · {entry['label']} · {entry['chunk_id']}")
+                            if entry.get("url") and answer.get("status") != "answered":
+                                st.link_button("Đối chiếu tóm tắt trên PubMed", entry["url"])
+
+
+def render_parallel_chat():
+    if mode == "So sánh":
+        st.markdown("<style>.block-container { max-width: 1260px; }</style>", unsafe_allow_html=True)
+    st.header("So sánh RAG và Agentic RAG" if mode == "So sánh" else "Hỏi đáp Agentic RAG")
+    if mode == "So sánh":
+        st.caption("Gửi cùng câu hỏi và bộ lọc cho hai hệ thống. Mỗi hệ thống giữ hội thoại riêng trong chế độ này.")
+    st.caption("Tra cứu học thuật về tài liệu Y học cổ truyền.")
+    web_fallback = st.checkbox(
+        "Cho phép Agentic RAG tìm bài báo trên web khi thiếu nguồn nội bộ",
+        value=True, disabled=bool(selected_documents), key=f"web_{mode}",
+        help="Europe PMC nhận các từ khóa học thuật do Agent tạo. Khi chọn tài liệu cụ thể, lượt hỏi chỉ dùng nguồn nội bộ.",
+    ) and not selected_documents
+    systems = list(SYSTEM_PATHS) if mode == "So sánh" else ["Agentic RAG"]
+    url = base_url.rstrip("/")
+    if st.session_state.get("parallel_url") != url:
+        st.session_state.parallel_url = url
+        st.session_state.parallel_chats = {}
+    chat = st.session_state.parallel_chats.setdefault(mode, {"tokens": {}, "turns": []})
+
+    if clear_history:
+        for system, token in list(chat["tokens"].items()):
+            if token:
+                try:
+                    request_api(f"{SYSTEM_PATHS[system]}/session", method="DELETE", headers={"X-YHCT-Session": token})
+                except (RuntimeError, TimeoutError) as error:
+                    st.error(f"{system}: {error}")
+                else:
+                    del chat["tokens"][system]
+        if not any(chat["tokens"].values()):
+            chat["turns"].clear()
+
+    for question, outcomes in chat["turns"]:
+        with st.chat_message("user"):
+            st.markdown(question)
+        show_outcomes(outcomes)
+
+    question = st.chat_input("Nhập câu hỏi về tài liệu Y học cổ truyền…", max_chars=1000, key=f"ask_{mode}")
+    if not question or not (question := question.strip()):
+        return
+    payload = {"query": question, "method": method, "top_k": top_k,
+               "document_ids": selected_documents or list(available_documents)}
+    with st.chat_message("user"):
+        st.markdown(question)
+    with st.spinner("Đang tra cứu tài liệu…"), ThreadPoolExecutor(max_workers=len(systems)) as executor:
+        requests = {name: executor.submit(run_system, name, chat["tokens"].get(name), payload, web_fallback)
+                    for name in systems}
+        outcomes = {}
+        for name, request in requests.items():
+            chat["tokens"][name], outcomes[name] = request.result()
+    chat["turns"].append((question, outcomes))
+    show_outcomes(outcomes)
+
+
+if mode != "RAG":
+    render_parallel_chat()
+    st.stop()
 
 
 if st.session_state.get("conversation_url") != base_url.rstrip("/"):

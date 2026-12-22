@@ -48,8 +48,6 @@ def spark_task(task_id, mode, description):
         do_xcom_push=False,
         doc_md=description,
     )
-
-
 with DAG(
     dag_id="yhct_lakehouse_spark_etl",
     description="Spark Delta ETL: Bronze → Silver → Gold",
@@ -64,24 +62,8 @@ with DAG(
     },
     tags=["yhct", "spark", "delta"],
 ) as dag:
-    check = spark_task(
-        "check_inputs_and_baselines",
-        "check",
-        "Kiểm tra sáu nguồn Bronze đang sử dụng và đối chiếu với Silver và Gold V2 trong cùng phạm vi.",
-    )
-    silver = spark_task(
-        "bronze_to_silver",
-        "silver",
-        "Làm sạch và loại bản trùng. Bronze có 1.386 đoạn, Silver giữ 1.378 đoạn.",
-    )
-    gold = spark_task(
-        "silver_to_gold",
-        "gold",
-        "Đọc Silver Delta, tạo ba bảng Gold về tài liệu, đoạn văn và chất lượng dữ liệu.",
-    )
-    verify = spark_task(
-        "verify_delta_outputs",
-        "verify",
-        "Đọc lại bốn bảng Delta và ghi số dòng, phiên bản và vị trí MinIO vào log.",
-    )
+    check = spark_task("check_inputs_and_baselines","check","Kiểm tra sáu nguồn Bronze đang sử dụng và đối chiếu với Silver và Gold V2 trong cùng phạm vi.",)
+    silver = spark_task("bronze_to_silver","silver","Làm sạch và loại bản trùng. Bronze có 1.386 đoạn, Silver giữ 1.378 đoạn.",)
+    gold = spark_task("silver_to_gold","gold","Đọc Silver Delta, tạo ba bảng Gold về tài liệu, đoạn văn và chất lượng dữ liệu.",)
+    verify = spark_task("verify_delta_outputs","verify","Đọc lại bốn bảng Delta và ghi số dòng, phiên bản và vị trí MinIO vào log.",)
     check >> silver >> gold >> verify
